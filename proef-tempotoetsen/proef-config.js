@@ -160,7 +160,7 @@
       'De proefperiode is voorbij',
       'De gratis proefperiode van de Tempotoetsen Generator is afgelopen. ' +
       'Bedankt om hem uit te proberen! Wil je hem blijven gebruiken? Neem dan een ' +
-      'abonnement op de Spelgenerator — dan hoort dit erbij.',
+      'abonnement op Zisa Tools — dan hoort dit erbij.',
       'Bekijk het aanbod'
     );
   }
@@ -170,7 +170,7 @@
       'Je gratis bladen zijn op',
       `Je hebt je <strong>2 weekbladen</strong> en <strong>2 huistaakbladen</strong>
        gebruikt. Leuk dat je de Tempotoetsen Generator hebt uitgeprobeerd!<br><br>
-       Wil je er onbeperkt mee aan de slag? Neem een abonnement op de Spelgenerator —
+       Wil je er onbeperkt mee aan de slag? Neem een abonnement op Zisa Tools —
        dan zit deze tool er gratis bij.`,
       'Bekijk het aanbod'
     );
@@ -314,7 +314,7 @@
         '🎉 Je laatste gratis blad',
         `Je hebt al je gratis weekbladen en huistaakbladen gedownload. Bedankt om de
          Tempotoetsen Generator uit te proberen!<br><br>
-         Wil je er onbeperkt mee aan de slag? Neem dan een abonnement op de Spelgenerator —
+         Wil je er onbeperkt mee aan de slag? Neem dan een abonnement op Zisa Tools —
          dan zit deze tool er gratis bij.`,
         'Bekijk het aanbod'
       );
@@ -339,7 +339,7 @@
         _toonPopup(
           '📅 Tweede weekblad gedownload',
           `Geen gratis weekbladen meer. Nog <strong>${overH}</strong> ${overH === 1 ? 'huistaakblad' : 'huistaakbladen'} over.<br><br>
-           Wil je onbeperkt weekbladen kunnen maken? Bekijk dan het abonnement op de Spelgenerator.`,
+           Wil je onbeperkt weekbladen kunnen maken? Bekijk dan het abonnement op Zisa Tools.`,
           'Bekijk het aanbod'
         );
       }
@@ -355,7 +355,7 @@
         _toonPopup(
           '🏠 Tweede huistaakblad gedownload',
           `Geen gratis huistaakbladen meer. Nog <strong>${overW}</strong> ${overW === 1 ? 'weekblad' : 'weekbladen'} over.<br><br>
-           Wil je er onbeperkt mee aan de slag? Bekijk dan het abonnement op de Spelgenerator.`,
+           Wil je er onbeperkt mee aan de slag? Bekijk dan het abonnement op Zisa Tools.`,
           'Bekijk het aanbod'
         );
       }
@@ -454,7 +454,7 @@
           _toonPopup(
             '📅 Geen gratis weekbladen meer',
             `Je hebt al je <strong>${maxW} gratis weekbladen</strong> gedownload.<br><br>
-             Wil je er meer? Neem dan een abonnement op de Spelgenerator. Flitsen blijft wel onbeperkt gratis!`,
+             Wil je er meer? Neem dan een abonnement op Zisa Tools. Flitsen blijft wel onbeperkt gratis!`,
             'Bekijk het aanbod'
           );
           return false;
@@ -463,7 +463,7 @@
           _toonPopup(
             '🏠 Geen gratis huistaakbladen meer',
             `Je hebt al je <strong>${maxH} gratis huistaakbladen</strong> gedownload.<br><br>
-             Wil je er meer? Neem dan een abonnement op de Spelgenerator. Flitsen blijft wel onbeperkt gratis!`,
+             Wil je er meer? Neem dan een abonnement op Zisa Tools. Flitsen blijft wel onbeperkt gratis!`,
             'Bekijk het aanbod'
           );
           return false;

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Toolvoorbeeld | Spelgenerator PRO</title>
-  <meta name="description" content="Bekijk wat je met een tool van Spelgenerator PRO kunt maken en instellen.">
+  <title>Toolvoorbeeld | Zisa Tools PRO</title>
+  <meta name="description" content="Bekijk wat je met een tool van Zisa Tools PRO kunt maken en instellen.">
   <style>
     :root{--ink:#382f28;--muted:#756b62;--paper:#fffdf9;--cream:#fff7ea;--accent:#df785e;--line:#eadfce;--shadow:0 18px 55px rgba(91,67,39,.12)}
     *{box-sizing:border-box}body{margin:0;background:#f8f4ed;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}a{color:inherit}.top{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.topin{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{text-decoration:none;font-family:Georgia,serif;font-weight:800;font-size:1.18rem}.brand b{color:var(--accent)}.back{text-decoration:none;font-weight:750;font-size:.92rem;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:white}.wrap{max-width:1120px;margin:auto;padding:54px 22px 80px}.crumb{font-size:.86rem;color:var(--muted);margin-bottom:18px}.crumb a{color:var(--muted)}.hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);gap:42px;align-items:center}.tag{display:inline-flex;padding:7px 12px;border-radius:999px;background:#fff0e8;color:#9b4a38;font-weight:800;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}h1{font-family:Georgia,serif;font-size:clamp(2.5rem,5vw,4.4rem);line-height:1.02;margin:16px 0 18px;letter-spacing:-.035em}.lead{font-size:1.13rem;color:var(--muted);max-width:680px}.visual{background:linear-gradient(145deg,#fffaf0,#f8e9d7);border:1px solid var(--line);border-radius:30px;min-height:420px;display:grid;place-items:center;padding:34px;box-shadow:var(--shadow);position:relative;overflow:hidden}.visual:before,.visual:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.58)}.visual:before{width:190px;height:190px;right:-50px;top:-55px}.visual:after{width:120px;height:120px;left:-30px;bottom:-30px}.visual img{position:relative;z-index:1;width:min(100%,380px);max-height:330px;object-fit:contain;filter:drop-shadow(0 13px 16px rgba(76,54,30,.15))}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 8px 28px rgba(91,67,39,.06)}.card h2{font-family:Georgia,serif;font-size:1.55rem;margin:0 0 14px}.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}.checks li{padding-left:29px;position:relative;color:#5f554c}.checks li:before{content:"✓";position:absolute;left:0;top:0;color:#2f9275;font-weight:900}.result{margin-top:24px;background:#342c27;color:#fff8ee;border-radius:26px;padding:32px;display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center}.result h2{font-family:Georgia,serif;font-size:1.8rem;margin:0 0 8px}.result p{margin:0;color:#eadfd4}.type{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;background:rgba(255,255,255,.12);padding:12px 16px;border-radius:999px;font-weight:800}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:12px;text-decoration:none;font-weight:850}.primary{background:#342c27;color:white}.secondary{background:white;border:1px solid var(--line)}.more{margin-top:58px;text-align:center}.more h2{font-family:Georgia,serif;font-size:2rem}.morelinks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.morelinks a{background:white;border:1px solid var(--line);border-radius:999px;padding:9px 14px;text-decoration:none;font-size:.9rem;font-weight:700}.notice{margin-top:36px;text-align:center;color:var(--muted);font-size:.88rem}.error{max-width:660px;margin:70px auto;text-align:center}.error h1{font-size:2.5rem}@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.visual{min-height:300px;order:-1}.visual img{max-height:250px}.result{grid-template-columns:1fr}.wrap{padding-top:30px}h1{font-size:2.7rem}.topin{padding:11px 14px}.brand{font-size:1rem}}
@@ -15,7 +15,7 @@
   </style>
 </head>
 <body>
-  <nav class="top"><div class="topin"><a class="brand" href="../index.html">🦓 Spelgenerator <b>PRO</b></a><a class="back" href="../index.html#zg-tools">← Alle tools</a></div></nav>
+  <nav class="top"><div class="topin"><a class="brand" href="../index.html">🦓 Zisa Tools <b>PRO</b></a><a class="back" href="../index.html#zg-tools">← Alle tools</a></div></nav>
   <main class="wrap" id="app"></main>
   <script>
   const tools={
@@ -117,10 +117,10 @@
   if(!x){
     app.innerHTML='<div class="error"><span class="tag">Voorbeeld niet gevonden</span><h1>Kies een tool uit het overzicht.</h1><p class="lead">Deze voorbeeldlink bestaat niet of is onvolledig.</p><div class="actions" style="justify-content:center"><a class="btn primary" href="../index.html#zg-tools">Terug naar alle tools</a></div></div>';
   }else{
-    document.title=x.n+' — voorbeeld | Spelgenerator PRO';
+    document.title=x.n+' — voorbeeld | Zisa Tools PRO';
     const others=Object.entries(tools).filter(([s,o])=>s!==slug&&o.c===x.c).slice(0,5);
     app.innerHTML=`
-      <div class="crumb"><a href="../index.html">Spelgenerator PRO</a> · <a href="../index.html#zg-tools">${x.c}</a> · ${x.n}</div>
+      <div class="crumb"><a href="../index.html">Zisa Tools PRO</a> · <a href="../index.html#zg-tools">${x.c}</a> · ${x.n}</div>
       <section class="hero">
         <div><span class="tag">${x.t==='Binnenkort'?'In ontwikkeling':'Voorbeeld'} · ${x.c}</span><h1>${x.n}</h1><p class="lead">${x.d}</p>${x.t==='Binnenkort'?'<p style="font-weight:800;color:#9a5b00">Nog niet beschikbaar in PRO. Je krijgt hier al een eerste vooruitblik.</p>':''}<div class="actions">${x.demo?`<a class="btn primary" href="${x.demo}">${x.tryLabel||'Probeer de demo'} ↗</a>`:''}<a class="btn ${x.demo?'secondary':'primary'}" href="https://tools.jufzisa.be/pro/koop.html" target="_blank" rel="noopener">${x.t==='Binnenkort'?'Ontdek de huidige PRO-tools ↗':'Zelf gebruiken met PRO ↗'}</a></div></div>
         <div class="visual"><img src="${x.imageUrl||'assets/'+x.i}" alt="Voorbeeldillustratie van ${x.n}"></div>
@@ -129,7 +129,7 @@
       <section class="grid"><article class="card"><h2>Wat kun je instellen?</h2><ul class="checks">${x.k.map(v=>`<li>${v}</li>`).join('')}</ul></article><article class="card"><h2>Waarom handig?</h2>${x.why?'<p>'+x.why+'</p>':'<p>Je vertrekt niet van een vast kant-en-klaar blad. Je kiest zelf wat past bij jouw les, waarna Zisa het materiaal of de weergave voor je opbouwt.</p><p><strong>Een andere versie nodig?</strong> Pas je keuzes aan en maak opnieuw.</p>'}</article></section>
       <section class="result"><div><h2>Dit levert de tool op</h2><p>${x.r}</p></div><span class="type">✓ ${x.t}</span></section>
       ${others.length?`<section class="more"><h2>Bekijk ook binnen ${x.c.toLowerCase()}</h2><div class="morelinks">${others.map(([s,o])=>`<a href="?tool=${s}">${o.n}</a>`).join('')}</div></section>`:''}
-      <p class="notice">${x.tryLabel ? "Dit is een informatieve voorbeeldpagina. Via de knop hierboven bekijk je de tool in Ontdek. Daar zie je welke mogelijkheden je kunt uitproberen." : "Dit is een informatieve voorbeeldpagina. De volledige generator of interactieve tool is beschikbaar na het inloggen bij Spelgenerator PRO."}</p>`;
+      <p class="notice">${x.tryLabel ? "Dit is een informatieve voorbeeldpagina. Via de knop hierboven bekijk je de tool in Ontdek. Daar zie je welke mogelijkheden je kunt uitproberen." : "Dit is een informatieve voorbeeldpagina. De volledige generator of interactieve tool is beschikbaar na het inloggen bij Zisa Tools PRO."}</p>`;
   }
   </script>
 <script src="https://tools.jufzisa.be/zisa-bezoekers.js" data-site="demo"></script>

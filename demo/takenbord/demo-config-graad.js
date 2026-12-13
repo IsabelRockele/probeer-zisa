@@ -230,10 +230,10 @@
         '<span class="demo-banner-emoji">🦓</span>' +
         '<span class="demo-banner-text">' +
           '<strong>Graadsklas-demo</strong> — wijzigingen worden niet bewaard. ' +
-          'In de volledige Spelgenerator werkt alles realtime en bewaart alles automatisch.' +
+          'In Zisa Tools werkt alles realtime en bewaart alles automatisch.' +
         '</span>' +
         '<a href="../../" class="demo-banner-btn">' +
-          'Meer over Spelgenerator →' +
+          'Meer over Zisa Tools →' +
         '</a>' +
         '<a href="./" class="demo-banner-btn" style="background:#e0e7ff;color:#4338ca;margin-left:8px;">' +
           '← Andere bord-demo proberen' +
@@ -394,7 +394,7 @@
         '<div class="demo-popup-title">' + titel + '</div>' +
         '<div class="demo-popup-text">' + tekst + '</div>' +
         '<a href="../../" class="demo-popup-btn-primary">' +
-          'Meer over Spelgenerator →' +
+          'Meer over Zisa Tools →' +
         '</a>' +
         '<button class="demo-popup-btn-secondary" onclick="document.getElementById(\'demo-popup\').remove()">' +
           'Terug naar demo' +
@@ -419,19 +419,19 @@
       {
         selector: '.graad-btn.pdf-1, .graad-btn.pdf-2',
         titel: 'PDF-rapport per klas',
-        tekst: 'In de Spelgenerator exporteer je met één klik een volledig PDF-rapport per klas — met overzicht, smileys, bevindingen en detailpagina\'s per leerling. Ideaal voor een oudercontact of rapport.',
+        tekst: 'In Zisa Tools exporteer je met één klik een volledig PDF-rapport per klas — met overzicht, smileys, bevindingen en detailpagina\'s per leerling. Ideaal voor een oudercontact of rapport.',
         icon: '📄'
       },
       {
         selector: '.graad-btn-qr',
         titel: 'Kinderen afvinken via iPad',
-        tekst: 'In de Spelgenerator maak je met één klik een QR-code. De kinderen kiezen hun klas (3A of 4A) en vinken zelf hun taken af op een iPad. Jij ziet realtime wie klaar is.',
+        tekst: 'In Zisa Tools maak je met één klik een QR-code. De kinderen kiezen hun klas (3A of 4A) en vinken zelf hun taken af op een iPad. Jij ziet realtime wie klaar is.',
         icon: '📱'
       },
       {
         selector: '.graad-btn-smartboard',
         titel: 'Smartboard-modus',
-        tekst: 'In de Spelgenerator open je met één klik een volledig scherm-smartboardweergave — zonder beheer-knoppen, grote taakhokjes, ideaal vanaf de achterkant van de klas.',
+        tekst: 'In Zisa Tools open je met één klik een volledig scherm-smartboardweergave — zonder beheer-knoppen, grote taakhokjes, ideaal vanaf de achterkant van de klas.',
         icon: '📺'
       }
     ];
@@ -476,7 +476,7 @@
         e.stopPropagation();
         toonDemoPopup(
           'Beheer per klasbord',
-          'In de Spelgenerator kan je leerlingen toevoegen, taken aanpassen, foto\'s toevoegen en veel meer per klasbord. De graadsklas-weergave werkt automatisch mee.',
+          'In Zisa Tools kan je leerlingen toevoegen, taken aanpassen, foto\'s toevoegen en veel meer per klasbord. De graadsklas-weergave werkt automatisch mee.',
           '⚙️'
         );
         return false;
@@ -494,7 +494,7 @@
         e.stopPropagation();
         toonDemoPopup(
           'Bevindingen per leerling',
-          'In de Spelgenerator typ je hier persoonlijke opmerkingen per leerling — "werkte zelfstandig", "had extra uitleg nodig" enz. Die komen mee in het PDF-rapport en blijven mooi bewaard.',
+          'In Zisa Tools typ je hier persoonlijke opmerkingen per leerling — "werkte zelfstandig", "had extra uitleg nodig" enz. Die komen mee in het PDF-rapport en blijven mooi bewaard.',
           '🔒'
         );
         return false;

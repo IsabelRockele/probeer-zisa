@@ -143,7 +143,7 @@
           '<strong>Dit is een demo met een fictieve voorbeeldklas</strong> — wijzigingen worden niet bewaard.' +
         '</span>' +
         '<a href="../../" class="demo-banner-btn">' +
-          'Meer over Spelgenerator →' +
+          'Meer over Zisa Tools →' +
         '</a>' +
       '</div>';
     document.body.insertBefore(banner, document.body.firstChild);
@@ -313,7 +313,7 @@
           '<div class="demo-popup-title">' + titel + '</div>' +
           '<div class="demo-popup-text">' + tekst + '</div>' +
           '<a href="../../" class="demo-popup-btn-primary">' +
-            'Meer over Spelgenerator →' +
+            'Meer over Zisa Tools →' +
           '</a>' +
           '<button class="demo-popup-btn-secondary" onclick="sluitDemoPopup()">' +
             'Terug naar de demo' +
@@ -386,31 +386,31 @@
 
     // Backup & herstel knop → verkoop-popup
     overschrijfFunctie('openBackupModal', 'Backup & herstel',
-      'In de Spelgenerator kan je je klasgegevens veilig opslaan en terugzetten. ' +
+      'In Zisa Tools kan je je klasgegevens veilig opslaan en terugzetten. ' +
       'Zo gaat er nooit werk verloren bij het wisselen van toestel of bij een nieuwe klas.',
       '💾');
 
     // Export/backup opslaan → popup
     overschrijfFunctie('exportData', 'Backup opslaan',
-      'Een backup opslaan werkt in de volledige Spelgenerator. ' +
+      'Een backup opslaan werkt in Zisa Tools. ' +
       'Je kan je klasgegevens exporteren als bestand en later terugzetten bij een nieuwe start van het schooljaar.',
       '💾');
 
     // Import/backup terugzetten → popup
     overschrijfFunctie('importData', 'Backup terugzetten',
-      'Een backup terugzetten werkt in de volledige Spelgenerator. ' +
+      'Een backup terugzetten werkt in Zisa Tools. ' +
       'Ideaal om bij een nieuw schooljaar je klas uit vorig jaar terug te halen.',
       '📂');
 
     // Nieuw schooljaar starten
     overschrijfFunctie('openNewSchoolYear', 'Nieuw schooljaar starten',
-      'In de Spelgenerator kan je met één klik je oude klas archiveren en fris starten met een nieuwe klas. ' +
+      'In Zisa Tools kan je met één klik je oude klas archiveren en fris starten met een nieuwe klas. ' +
       'Namen en instellingen blijven bewaard zodat je snel weer aan de slag kan.',
       '🎒');
 
     // QR code / iPad-modus → verkoop-popup
     overschrijfFunctie('openQrModal', 'Kinderen laten afvinken via iPad',
-      'In de Spelgenerator maak je met één klik een QR-code. Kinderen scannen die en kunnen hun eigen taken afvinken — zonder inlog. ' +
+      'In Zisa Tools maak je met één klik een QR-code. Kinderen scannen die en kunnen hun eigen taken afvinken — zonder inlog. ' +
       'Jij ziet realtime wie klaar is, welke smiley ze hebben gezet en welke taken nog openstaan.',
       '📱');
 
@@ -424,7 +424,7 @@
     // Nieuw bord → verkoop-popup
     overschrijfFunctie('openNieuwBordModal', 'Nieuwe klas aanmaken',
       'In de demo kan je niet zelf een nieuwe klas starten. ' +
-      'In de Spelgenerator kan je tot 4 borden per type aanmaken — perfect voor meerdere klassen of niveaugroepen.',
+      'In Zisa Tools kan je tot 4 borden per type aanmaken — perfect voor meerdere klassen of niveaugroepen.',
       '🎯');
 
     // Welkomstbord: in demo hebben we geen welkomstbord, dus redirect naar keuze

@@ -61,7 +61,7 @@ const PdfEngine = (() => {
   }
 
 function _tekenVoettekst() {
-    const footerText = "juf Zisa's spelgenerator - www.jufzisa.be";
+    const footerText = "Zisa Tools - www.jufzisa.be";
     doc.setFont('helvetica', 'italic');
     doc.setFontSize(8);
     doc.setTextColor(160, 160, 160); // Subtiel grijs

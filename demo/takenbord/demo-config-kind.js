@@ -159,7 +159,7 @@
           '<strong>Dit is een demo met een fictieve voorbeeldklas</strong> — wijzigingen worden niet bewaard.' +
         '</span>' +
         '<a href="../../" class="demo-banner-btn">' +
-          'Meer over Spelgenerator →' +
+          'Meer over Zisa Tools →' +
         '</a>' +
       '</div>';
     document.body.insertBefore(banner, document.body.firstChild);
@@ -330,7 +330,7 @@
           '<div class="demo-popup-title">' + titel + '</div>' +
           '<div class="demo-popup-text">' + tekst + '</div>' +
           '<a href="../../" class="demo-popup-btn-primary">' +
-            'Meer over Spelgenerator →' +
+            'Meer over Zisa Tools →' +
           '</a>' +
           '<button class="demo-popup-btn-secondary" onclick="sluitDemoPopup()">' +
             'Terug naar de demo' +
@@ -403,24 +403,24 @@
 
     // Backup opslaan / terugzetten → popups
     overschrijfFunctie('exportTakenbord', 'Backup opslaan',
-      'Een backup opslaan werkt in de volledige Spelgenerator. ' +
+      'Een backup opslaan werkt in Zisa Tools. ' +
       'Je kan je klasgegevens exporteren als bestand en later terugzetten bij een nieuw schooljaar.',
       '💾');
 
     overschrijfFunctie('importTakenbord', 'Backup terugzetten',
-      'Een backup terugzetten werkt in de volledige Spelgenerator. ' +
+      'Een backup terugzetten werkt in Zisa Tools. ' +
       'Ideaal bij een nieuw schooljaar om je oude klas terug te halen.',
       '📂');
 
     // Nieuw schooljaar
     overschrijfFunctie('openKindNewSchoolYear', 'Nieuw schooljaar starten',
-      'In de Spelgenerator kan je met één klik je oude klas archiveren en fris starten. ' +
+      'In Zisa Tools kan je met één klik je oude klas archiveren en fris starten. ' +
       'Namen en instellingen blijven bewaard zodat je snel weer aan de slag kan.',
       '🎒');
 
     // QR-code voor kinderen
     overschrijfFunctie('openQrTakenbord', 'Kinderen laten afvinken via iPad',
-      'In de Spelgenerator maak je met één klik een QR-code. Kinderen scannen die en zien hun eigen persoonlijke taken op de iPad. ' +
+      'In Zisa Tools maak je met één klik een QR-code. Kinderen scannen die en zien hun eigen persoonlijke taken op de iPad. ' +
       'Jij ziet realtime wie klaar is.',
       '📱');
 
@@ -433,7 +433,7 @@
 
     // PDF-rapport
     overschrijfFunctie('openPdfModalKind', 'PDF rapport maken',
-      'PDF-rapporten maken werkt in de volledige Spelgenerator. Je kan per leerling een overzicht exporteren van afgewerkte taken en smiley\'s — handig voor oudergesprekken.',
+      'PDF-rapporten maken werkt in Zisa Tools. Je kan per leerling een overzicht exporteren van afgewerkte taken en smiley\'s — handig voor oudergesprekken.',
       '📄');
 
     // "Klaar voor vandaag" scherm: voeg terug-knoppen toe
@@ -446,7 +446,7 @@
           '<div style="background:#fff;border-radius:24px;padding:32px 28px;max-width:420px;width:100%;box-shadow:0 12px 40px rgba(0,0,0,.1);text-align:center;font-family:\'Nunito\',sans-serif;">' +
             '<div style="font-size:48px;margin-bottom:12px;">✅</div>' +
             '<div style="font-size:22px;font-weight:800;color:#1e1b4b;margin-bottom:8px;">Klaar voor vandaag!</div>' +
-            '<div style="font-size:15px;color:#64748b;line-height:1.6;margin-bottom:24px;">Goed gedaan! In de volledige Spelgenerator worden je taken automatisch opgeslagen.</div>' +
+            '<div style="font-size:15px;color:#64748b;line-height:1.6;margin-bottom:24px;">Goed gedaan! In Zisa Tools worden je taken automatisch opgeslagen.</div>' +
             '<button onclick="document.getElementById(\'kind-klaar-overlay\').remove()" style="background:#6366f1;color:#fff;border:none;border-radius:10px;padding:12px 24px;font-size:15px;font-weight:800;cursor:pointer;font-family:inherit;margin-bottom:10px;width:100%;">' +
               '← Terug naar takenbord' +
             '</button>' +

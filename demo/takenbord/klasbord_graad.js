@@ -625,7 +625,7 @@ function init(){
 
   window.fbOnReady(function(uid){
     if(!uid){
-      toonFout('Je bent niet ingelogd. Log eerst in via Spelgenerator PRO.');
+      toonFout('Je bent niet ingelogd. Log eerst in via Zisa Tools PRO.');
       return;
     }
 

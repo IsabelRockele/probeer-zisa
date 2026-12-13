@@ -175,7 +175,7 @@
           e.stopPropagation();
           window.toonDemoPopup(
             'Nieuw schooljaar starten',
-            'In de Spelgenerator kan je elk nieuw schooljaar een fris startpunt maken terwijl je oude gegevens bewaard blijven. Maximum 2 schooljaren tegelijk — perfect om te vergelijken.',
+            'In Zisa Tools kan je elk nieuw schooljaar een fris startpunt maken terwijl je oude gegevens bewaard blijven. Maximum 2 schooljaren tegelijk — perfect om te vergelijken.',
             '🎒'
           );
         });

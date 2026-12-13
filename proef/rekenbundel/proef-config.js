@@ -179,7 +179,7 @@
     // Daarom behouden we hier wel een eigen blokkade-scherm
     _toonBlokkade(
       'Je 2 gratis bundels zijn op',
-      'Je hebt je <strong>2 gratis proefbundels</strong> gebruikt. Leuk dat je de generator hebt uitgeprobeerd!<br><br>Wil je onbeperkt bundels maken, vraagstukken gebruiken en volledige oplossingssleutels downloaden? Neem dan een abonnement op de Spelgenerator.',
+      'Je hebt je <strong>2 gratis proefbundels</strong> gebruikt. Leuk dat je de generator hebt uitgeprobeerd!<br><br>Wil je onbeperkt bundels maken, vraagstukken gebruiken en volledige oplossingssleutels downloaden? Neem dan een abonnement op Zisa Tools.',
       'Bekijk het aanbod'
     );
   }
@@ -328,7 +328,7 @@
   function _toonPopupSleutelGeblokkeerd() {
     _toonPopup(
       '🔑 Oplossingssleutel is een PRO-feature',
-      'In de gratis proef kan je wel bundels maken, maar de <strong>automatische oplossingssleutel</strong> zit alleen in het abonnement op de Spelgenerator.<br><br>Zo scheelt het je uren nakijkwerk!',
+      'In de gratis proef kan je wel bundels maken, maar de <strong>automatische oplossingssleutel</strong> zit alleen in het abonnement op Zisa Tools.<br><br>Zo scheelt het je uren nakijkwerk!',
       'Bekijk het aanbod'
     );
   }
@@ -336,7 +336,7 @@
   function _toonPopupVraagstukkenGeblokkeerd() {
     _toonPopup(
       '📖 Vraagstukken zijn een PRO-feature',
-      'Met <strong>AI-vraagstukken</strong> laat je Claude op maat vraagstukken maken voor je leerjaar, thema en bewerking. Een echte tijdwinner voor de leerkracht!<br><br>Deze feature zit alleen in het abonnement op de Spelgenerator.',
+      'Met <strong>AI-vraagstukken</strong> laat je Claude op maat vraagstukken maken voor je leerjaar, thema en bewerking. Een echte tijdwinner voor de leerkracht!<br><br>Deze feature zit alleen in het abonnement op Zisa Tools.',
       'Bekijk het aanbod'
     );
   }
