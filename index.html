@@ -5,1088 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Zisa Tools PRO — De leerkrachtentoolbox van juf Zisa</title>
   <meta name="description" content="Maak oefenbundels, werkbladen, spellen, puzzels en visuele klasmaterialen met de leerkrachtentoolbox van juf Zisa. Voor alle onderwijsnetten bruikbaar.">
-  <link rel="icon" href="zisa.png" type="image/png">
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap');
-
-/* ============= Reset binnen onze container ============= */
-.zg-page, .zg-page *, .zg-page *::before, .zg-page *::after {
-  box-sizing: border-box;
-}
-.zg-page {
-  --zg-warm-1: #FFF9F0;
-  --zg-warm-2: #FDF3E4;
-  --zg-warm-3: #FAE8D0;
-  --zg-cream: #FFFCF6;
-  --zg-honey: #F5B945;
-  --zg-honey-soft: #FCE4A6;
-  --zg-coral: #E8826E;
-  --zg-coral-soft: #FBDDD3;
-  --zg-sage: #7BA694;
-  --zg-sage-soft: #D7E5DE;
-  --zg-lavender: #9B89B3;
-  --zg-lavender-soft: #E2DCEB;
-  --zg-sky: #7BA8C9;
-  --zg-sky-soft: #D9E6F0;
-  --zg-mint: #8FBFB3;
-  --zg-rose: #E5A0A0;
-  --zg-ink: #3A3128;
-  --zg-ink-soft: #6B5F54;
-  --zg-line: #EFE4D2;
-  --zg-shadow: 0 4px 20px rgba(150, 110, 60, 0.08);
-  --zg-shadow-lg: 0 12px 40px rgba(150, 110, 60, 0.12);
-
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  color: var(--zg-ink);
-  line-height: 1.65;
-  background: var(--zg-warm-1);
-  border-radius: 24px;
-  overflow: hidden;
-}
-.zg-page h1, .zg-page h2, .zg-page h3 {
-  font-family: 'Fraunces', Georgia, serif;
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--zg-ink);
-  margin: 0;
-  letter-spacing: -0.01em;
-}
-.zg-page p { margin: 0; }
-.zg-page a { color: inherit; text-decoration: none; }
-.zg-page ul { margin: 0; padding: 0; list-style: none; }
-
-/* ============= Container ============= */
-.zg-wrap {
-  max-width: min(1500px, 96vw);
-  margin: 0 auto;
-  padding: 0 28px;
-}
-
-
-/* ============= Hero ============= */
-.zg-hero {
-  background: linear-gradient(160deg, var(--zg-warm-2) 0%, var(--zg-warm-1) 60%, var(--zg-honey-soft) 100%);
-  padding: 80px 0 100px;
-  position: relative;
-  overflow: hidden;
-}
-.zg-hero::before {
-  content: '';
-  position: absolute;
-  top: -100px; right: -80px;
-  width: 400px; height: 400px;
-  background: radial-gradient(circle, var(--zg-coral-soft) 0%, transparent 70%);
-  opacity: 0.6;
-  border-radius: 50%;
-}
-.zg-hero::after {
-  content: '';
-  position: absolute;
-  bottom: -120px; left: -100px;
-  width: 350px; height: 350px;
-  background: radial-gradient(circle, var(--zg-sage-soft) 0%, transparent 70%);
-  opacity: 0.5;
-  border-radius: 50%;
-}
-.zg-hero-inner {
-  display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 60px;
-  align-items: center;
-  position: relative;
-  z-index: 2;
-}
-.zg-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: white;
-  padding: 8px 16px;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--zg-ink-soft);
-  box-shadow: var(--zg-shadow);
-  margin-bottom: 24px;
-}
-.zg-pill-dot {
-  width: 8px; height: 8px;
-  background: var(--zg-honey);
-  border-radius: 50%;
-}
-.zg-hero h1 {
-  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
-  font-weight: 800;
-  margin-bottom: 22px;
-}
-.zg-hero h1 em {
-  font-style: italic;
-  font-weight: 500;
-  color: var(--zg-coral);
-}
-.zg-hero-lead {
-  font-size: 1.15rem;
-  color: var(--zg-ink-soft);
-  max-width: 540px;
-  margin-bottom: 32px;
-}
-.zg-cta-row {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 24px;
-}
-.zg-page a.zg-btn,
-.zg-page a.zg-btn:visited {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 14px 26px;
-  border-radius: 14px;
-  font-weight: 600 !important;
-  font-size: 1rem;
-  font-family: inherit;
-  transition: transform 0.2s, box-shadow 0.2s;
-  border: none;
-  cursor: pointer;
-  text-decoration: none !important;
-}
-.zg-page a.zg-btn-primary,
-.zg-page a.zg-btn-primary:visited,
-.zg-page a.zg-btn-primary:hover,
-.zg-page a.zg-btn-primary:active {
-  background: #3A3128 !important;
-  color: #FFF9F0 !important;
-  box-shadow: 0 4px 14px rgba(58, 49, 40, 0.25);
-}
-.zg-page a.zg-btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(58, 49, 40, 0.3);
-}
-.zg-page a.zg-btn-secondary,
-.zg-page a.zg-btn-secondary:visited,
-.zg-page a.zg-btn-secondary:hover,
-.zg-page a.zg-btn-secondary:active {
-  background: #FFFFFF !important;
-  color: #3A3128 !important;
-  box-shadow: var(--zg-shadow);
-}
-.zg-page a.zg-btn-secondary:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--zg-shadow-lg);
-}
-.zg-hero-note {
-  font-size: 0.9rem;
-  color: var(--zg-ink-soft);
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  align-items: center;
-}
-.zg-hero-note span { display: inline-flex; align-items: center; gap: 6px; }
-
-/* Hero illustratie */
-.zg-hero-visual {
-  position: relative;
-  min-height: 380px;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.zg-hero-zisa {
-  width: 100%;
-  max-width: 460px;
-  height: auto;
-  display: block;
-  filter: drop-shadow(0 16px 32px rgba(150, 110, 60, 0.18));
-  animation: zg-zisa-float 6s ease-in-out infinite;
-}
-@keyframes zg-zisa-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .zg-hero-zisa { animation: none; }
-}
-.zg-card-stack {
-  position: absolute;
-  inset: 0;
-}
-.zg-card-mock {
-  position: absolute;
-  background: white;
-  border-radius: 20px;
-  box-shadow: var(--zg-shadow-lg);
-  padding: 22px;
-}
-.zg-card-1 {
-  top: 0; left: 0;
-  width: 65%; height: 65%;
-  transform: rotate(-3deg);
-  background: linear-gradient(135deg, white 0%, var(--zg-honey-soft) 100%);
-}
-.zg-card-2 {
-  bottom: 0; right: 0;
-  width: 60%; height: 60%;
-  transform: rotate(4deg);
-  z-index: 2;
-}
-.zg-card-3 {
-  top: 30%; right: 5%;
-  width: 90px; height: 90px;
-  background: var(--zg-coral);
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  font-weight: 700;
-  text-align: center;
-  font-size: 0.85rem;
-  transform: rotate(-8deg);
-  z-index: 3;
-  box-shadow: 0 10px 30px rgba(232, 130, 110, 0.4);
-}
-.zg-mock-title {
-  font-family: 'Fraunces', serif;
-  font-weight: 700;
-  font-size: 1.05rem;
-  margin-bottom: 12px;
-  color: var(--zg-ink);
-}
-.zg-mock-line {
-  height: 8px;
-  background: var(--zg-warm-3);
-  border-radius: 4px;
-  margin: 6px 0;
-}
-.zg-mock-line.zg-short { width: 55%; }
-.zg-mock-line.zg-honey { background: var(--zg-honey-soft); }
-.zg-mock-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 6px;
-  margin-top: 14px;
-}
-.zg-mock-cell {
-  aspect-ratio: 1;
-  background: var(--zg-warm-2);
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--zg-ink-soft);
-}
-
-/* ============= Sectie ============= */
-.zg-section {
-  padding: 90px 0;
-  position: relative;
-}
-.zg-section.zg-cream { background: var(--zg-cream); }
-.zg-section.zg-soft { background: var(--zg-warm-2); }
-.zg-section-header { margin-bottom: 50px; max-width: 1000px; }
-.zg-eyebrow {
-  display: inline-block;
-  color: var(--zg-coral);
-  font-weight: 600;
-  font-size: 0.9rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  margin-bottom: 14px;
-}
-.zg-section h2 {
-  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
-  font-weight: 700;
-  margin-bottom: 16px;
-}
-.zg-section-lead {
-  font-size: 1.1rem;
-  color: var(--zg-ink-soft);
-}
-
-/* ============= Voordelen ============= */
-.zg-grid-3 {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 22px;
-}
-.zg-feature {
-  background: white;
-  border-radius: 20px;
-  padding: 32px 28px;
-  box-shadow: var(--zg-shadow);
-  transition: transform 0.25s, box-shadow 0.25s;
-}
-.zg-feature:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--zg-shadow-lg);
-}
-.zg-feature-icon {
-  width: 52px; height: 52px;
-  border-radius: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.5rem;
-  margin-bottom: 20px;
-}
-.zg-feature:nth-child(1) .zg-feature-icon { background: var(--zg-honey-soft); }
-.zg-feature:nth-child(2) .zg-feature-icon { background: var(--zg-coral-soft); }
-.zg-feature:nth-child(3) .zg-feature-icon { background: var(--zg-sage-soft); }
-.zg-feature:nth-child(4) .zg-feature-icon { background: var(--zg-lavender-soft); }
-.zg-feature h3 {
-  font-size: 1.2rem;
-  margin-bottom: 10px;
-}
-.zg-feature p {
-  color: var(--zg-ink-soft);
-  font-size: 0.97rem;
-  line-height: 1.6;
-}
-
-/* ============= Categorieën ============= */
-.zg-cat-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-.zg-cat {
-  background: white;
-  border-radius: 18px;
-  overflow: hidden;
-  box-shadow: var(--zg-shadow);
-  transition: box-shadow 0.25s;
-}
-.zg-cat[open] {
-  box-shadow: var(--zg-shadow-lg);
-}
-.zg-cat summary {
-  list-style: none;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 22px 26px;
-  font-family: 'Fraunces', serif;
-  font-weight: 600;
-  font-size: 1.2rem;
-  transition: background 0.2s;
-}
-.zg-cat summary::-webkit-details-marker { display: none; }
-.zg-cat summary:hover { background: var(--zg-warm-1); }
-.zg-cat-icon {
-  width: 46px; height: 46px;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.4rem;
-  flex-shrink: 0;
-  background: var(--zg-cat-soft, var(--zg-honey-soft));
-}
-.zg-cat-name { flex-grow: 1; color: var(--zg-ink); }
-.zg-cat-count {
-  font-family: 'Inter', sans-serif;
-  font-size: 0.8rem;
-  font-weight: 600;
-  background: var(--zg-warm-2);
-  color: var(--zg-ink-soft);
-  padding: 5px 12px;
-  border-radius: 999px;
-}
-.zg-cat-arrow {
-  font-size: 1.4rem;
-  color: var(--zg-cat-color, var(--zg-honey));
-  transition: transform 0.3s;
-  font-family: 'Inter', sans-serif;
-  font-weight: 300;
-  line-height: 1;
-}
-.zg-cat[open] .zg-cat-arrow { transform: rotate(45deg); }
-.zg-cat-body {
-  padding: 8px 26px 26px;
-  border-top: 1px solid var(--zg-line);
-  margin-top: 0;
-  padding-top: 22px;
-}
-.zg-tools {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 10px;
-}
-.zg-tool {
-  background: var(--zg-warm-1);
-  border-radius: 12px;
-  padding: 14px 16px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 0.93rem;
-  font-weight: 500;
-  color: var(--zg-ink);
-  transition: background 0.2s, transform 0.2s;
-  text-decoration: none;
-  cursor: pointer;
-}
-.zg-tool:hover {
-  background: var(--zg-cat-soft, var(--zg-warm-2));
-  transform: translateY(-2px);
-}
-.zg-tool-emoji {
-  font-size: 1.2rem;
-  flex-shrink: 0;
-}
-.zg-tool-example-arrow {
-  margin-left: auto;
-  color: var(--zg-coral);
-  font-weight: 800;
-  font-size: 0.82rem;
-  white-space: nowrap;
-}
-.zg-upcoming-badge {
-  display: inline-flex;
-  padding: 3px 7px;
-  border-radius: 999px;
-  background: #fff0d9;
-  color: #9a5b00;
-  font-size: 0.66rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-}
-.zg-cat-note {
-  margin-top: 16px;
-  padding: 14px 18px;
-  background: var(--zg-warm-1);
-  border-radius: 12px;
-  font-size: 0.9rem;
-  color: var(--zg-ink-soft);
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-}
-.zg-cat-bottom {
-  margin-top: 30px;
-  text-align: center;
-  font-size: 1rem;
-  color: var(--zg-ink-soft);
-}
-
-/* Categoriekleuren */
-.zg-cat.zg-c-reken { --zg-cat-color: var(--zg-honey); --zg-cat-soft: var(--zg-honey-soft); }
-.zg-cat.zg-c-taal { --zg-cat-color: var(--zg-sky); --zg-cat-soft: var(--zg-sky-soft); }
-.zg-cat.zg-c-puzzel { --zg-cat-color: var(--zg-lavender); --zg-cat-soft: var(--zg-lavender-soft); }
-.zg-cat.zg-c-creatief { --zg-cat-color: var(--zg-sage); --zg-cat-soft: var(--zg-sage-soft); }
-.zg-cat.zg-c-spel { --zg-cat-color: var(--zg-coral); --zg-cat-soft: var(--zg-coral-soft); }
-.zg-cat.zg-c-tijd { --zg-cat-color: var(--zg-mint); --zg-cat-soft: #D7EBE5; }
-.zg-cat.zg-c-klas { --zg-cat-color: var(--zg-rose); --zg-cat-soft: #F5DDDD; }
-
-/* ============= Probeer zelf ============= */
-.zg-try {
-  background: white;
-  border-radius: 24px;
-  padding: 60px 50px;
-  box-shadow: var(--zg-shadow-lg);
-  position: relative;
-  overflow: hidden;
-}
-.zg-try::before {
-  content: '';
-  position: absolute;
-  top: -80px;
-  left: -80px;
-  width: 250px;
-  height: 250px;
-  background: radial-gradient(circle, var(--zg-honey-soft) 0%, transparent 70%);
-  opacity: 0.7;
-  border-radius: 50%;
-}
-.zg-try::after {
-  content: '';
-  position: absolute;
-  bottom: -80px;
-  right: -80px;
-  width: 250px;
-  height: 250px;
-  background: radial-gradient(circle, var(--zg-coral-soft) 0%, transparent 70%);
-  opacity: 0.6;
-  border-radius: 50%;
-}
-.zg-try > * { position: relative; z-index: 2; }
-
-.zg-try-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 22px;
-}
-.zg-page a.zg-try-tile,
-.zg-page a.zg-try-tile:visited {
-  display: block;
-  background: var(--zg-warm-1);
-  border-radius: 18px;
-  padding: 32px 28px;
-  text-decoration: none !important;
-  color: var(--zg-ink) !important;
-  transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
-  position: relative;
-}
-.zg-page a.zg-try-tile:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--zg-shadow-lg);
-  background: white;
-}
-.zg-page a.zg-try-tile-hot,
-.zg-page a.zg-try-tile-hot:visited {
-  background: linear-gradient(135deg, var(--zg-honey-soft) 0%, var(--zg-coral-soft) 100%);
-}
-.zg-page a.zg-try-tile-hot:hover {
-  background: linear-gradient(135deg, var(--zg-honey-soft) 0%, var(--zg-coral-soft) 100%);
-}
-.zg-try-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: white;
-  color: var(--zg-ink);
-  padding: 6px 14px;
-  border-radius: 999px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  margin-bottom: 16px;
-  box-shadow: var(--zg-shadow);
-}
-.zg-try-badge-dot {
-  width: 7px;
-  height: 7px;
-  background: var(--zg-coral);
-  border-radius: 50%;
-  animation: zg-pulse 2s ease-in-out infinite;
-}
-@keyframes zg-pulse {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.5; transform: scale(1.4); }
-}
-.zg-try-emoji {
-  font-size: 2.4rem;
-  margin-bottom: 14px;
-  line-height: 1;
-}
-.zg-try-tile h3 {
-  font-size: 1.25rem;
-  margin-bottom: 10px;
-  color: var(--zg-ink);
-}
-.zg-try-tile p {
-  color: var(--zg-ink-soft);
-  font-size: 0.95rem;
-  line-height: 1.55;
-  margin-bottom: 18px;
-}
-.zg-try-arrow {
-  display: inline-block;
-  font-weight: 600;
-  color: var(--zg-coral);
-  font-size: 0.95rem;
-  transition: transform 0.2s;
-}
-.zg-page a.zg-try-tile:hover .zg-try-arrow {
-  transform: translateX(4px);
-}
-.zg-discover-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 32px;
-  padding: 34px 38px;
-  border: 2px solid #f0c85d;
-  border-radius: 22px;
-  background: linear-gradient(135deg, #fff8df 0%, #edf8f3 100%);
-  box-shadow: var(--zg-shadow);
-}
-.zg-discover-main { display: flex; align-items: flex-start; gap: 20px; }
-.zg-discover-icon {
-  display: grid;
-  place-items: center;
-  flex: 0 0 112px;
-  width: 112px;
-  height: 112px;
-  border-radius: 20px;
-  background: white;
-  box-shadow: var(--zg-shadow);
-  overflow: hidden;
-}
-.zg-discover-icon img { width: 100%; height: 100%; object-fit: contain; }
-.zg-discover-copy h3 { margin: 0 0 8px; font-size: 1.45rem; color: var(--zg-ink); }
-.zg-discover-copy p { margin: 0; color: var(--zg-ink-soft); line-height: 1.6; }
-.zg-discover-points { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 14px; }
-.zg-discover-points span { color: #315b4a; font-size: .84rem; font-weight: 700; }
-.zg-page a.zg-discover-button,
-.zg-page a.zg-discover-button:visited {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 250px;
-  padding: 16px 22px;
-  border-radius: 14px;
-  background: #173f73;
-  color: white !important;
-  text-decoration: none !important;
-  font-weight: 900;
-  box-shadow: 0 9px 20px rgba(23,63,115,.2);
-  transition: transform .2s, background .2s, box-shadow .2s;
-}
-.zg-page a.zg-discover-button:hover {
-  transform: translateY(-3px);
-  background: #0e315d;
-  box-shadow: 0 13px 26px rgba(23,63,115,.27);
-}
-@media (max-width: 600px) {
-  .zg-try { padding: 45px 28px; }
-  .zg-discover-card { grid-template-columns: 1fr; padding: 25px 20px; gap: 22px; }
-  .zg-discover-main { display: block; }
-  .zg-discover-icon { margin-bottom: 16px; }
-  .zg-page a.zg-discover-button { width: 100%; min-width: 0; }
-}
-
-/* ============= Prijzen ============= */
-.zg-pricing {
-  background: linear-gradient(165deg, var(--zg-warm-2) 0%, var(--zg-honey-soft) 100%);
-  padding: 90px 0;
-}
-.zg-pricing .zg-section-header {
-  max-width: none;
-}
-.zg-prices {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 20px;
-  align-items: stretch;
-}
-.zg-price {
-  background: white;
-  border-radius: 22px;
-  padding: 38px 24px;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  box-shadow: var(--zg-shadow);
-  transition: transform 0.25s, box-shadow 0.25s;
-}
-.zg-price:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--zg-shadow-lg);
-}
-.zg-price.zg-featured {
-  background: var(--zg-ink);
-  color: var(--zg-warm-1);
-}
-.zg-price.zg-featured h3,
-.zg-price.zg-featured .zg-price-amount {
-  color: var(--zg-warm-1);
-}
-.zg-price.zg-featured .zg-price-sub,
-.zg-price.zg-featured .zg-price-period,
-.zg-price.zg-featured .zg-price-list li {
-  color: rgba(255, 249, 240, 0.85);
-}
-.zg-price.zg-featured .zg-price-list li {
-  border-bottom-color: rgba(255, 249, 240, 0.15);
-}
-.zg-price-badge {
-  position: absolute;
-  top: -12px;
-  right: 28px;
-  background: var(--zg-coral);
-  color: white;
-  padding: 6px 16px;
-  border-radius: 999px;
-  font-size: 0.78rem;
-  font-weight: 700;
-}
-.zg-price-illu {
-  display: block;
-  width: 160px;
-  height: 160px;
-  object-fit: contain;
-  margin: -8px auto 16px;
-  filter: drop-shadow(0 4px 10px rgba(150, 110, 60, 0.15));
-}
-.zg-price h3 {
-  font-size: 1.4rem;
-  margin-bottom: 6px;
-}
-.zg-price-sub {
-  color: var(--zg-ink-soft);
-  font-size: 0.95rem;
-  margin-bottom: 24px;
-  min-height: 44px;
-}
-.zg-price-amount {
-  font-family: 'Fraunces', serif;
-  font-weight: 700;
-  font-size: 2.6rem;
-  line-height: 1;
-  margin-bottom: 4px;
-  display: flex;
-  align-items: baseline;
-  gap: 5px;
-}
-.zg-price-amount .zg-euro { font-size: 1.4rem; }
-.zg-price-period {
-  font-size: 0.92rem;
-  font-weight: 500;
-  color: var(--zg-ink-soft);
-  font-family: 'Inter', sans-serif;
-}
-.zg-price-list {
-  margin: 24px 0;
-  flex-grow: 1;
-}
-.zg-price-list li {
-  padding: 10px 0 10px 28px;
-  position: relative;
-  font-size: 0.95rem;
-  border-bottom: 1px solid var(--zg-line);
-}
-.zg-price-list li:last-child { border-bottom: none; }
-.zg-price-list li::before {
-  content: '✓';
-  position: absolute;
-  left: 0;
-  top: 10px;
-  color: var(--zg-honey);
-  font-weight: 700;
-}
-.zg-price.zg-featured .zg-price-list li::before { color: var(--zg-honey); }
-.zg-page a.zg-price-cta,
-.zg-page a.zg-price-cta:visited,
-.zg-page a.zg-price-cta:hover {
-  display: block;
-  text-align: center;
-  background: #3A3128 !important;
-  color: #FFF9F0 !important;
-  padding: 14px 22px;
-  border-radius: 12px;
-  font-weight: 600 !important;
-  text-decoration: none !important;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.zg-page a.zg-price-cta:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(58, 49, 40, 0.25);
-}
-.zg-page .zg-price.zg-featured a.zg-price-cta,
-.zg-page .zg-price.zg-featured a.zg-price-cta:visited,
-.zg-page .zg-price.zg-featured a.zg-price-cta:hover {
-  background: #F5B945 !important;
-  color: #3A3128 !important;
-}
-.zg-page .zg-price.zg-featured a.zg-price-cta:hover {
-  box-shadow: 0 6px 18px rgba(245, 185, 69, 0.4);
-}
-
-/* ============= FAQ ============= */
-.zg-faq {
-  max-width: 760px;
-  margin: 0 auto;
-}
-.zg-faq-item {
-  background: white;
-  border-radius: 14px;
-  margin-bottom: 12px;
-  overflow: hidden;
-  box-shadow: var(--zg-shadow);
-  transition: box-shadow 0.2s;
-}
-.zg-faq-item[open] { box-shadow: var(--zg-shadow-lg); }
-.zg-faq-item summary {
-  list-style: none;
-  cursor: pointer;
-  padding: 20px 24px;
-  font-weight: 600;
-  font-size: 1rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  font-family: 'Fraunces', serif;
-}
-.zg-faq-item summary::-webkit-details-marker { display: none; }
-.zg-faq-item summary::after {
-  content: '+';
-  font-size: 1.5rem;
-  font-weight: 300;
-  color: var(--zg-coral);
-  transition: transform 0.25s;
-  line-height: 1;
-}
-.zg-faq-item[open] summary::after { transform: rotate(45deg); }
-.zg-faq-body {
-  padding: 0 24px 22px;
-  color: var(--zg-ink-soft);
-  font-size: 0.97rem;
-  line-height: 1.7;
-}
-
-/* ============= Eindblok ============= */
-.zg-final {
-  background: linear-gradient(135deg, var(--zg-ink) 0%, #2A2218 100%);
-  color: var(--zg-warm-1);
-  text-align: center;
-  padding: 80px 28px;
-  border-radius: 24px;
-  margin: 60px 24px;
-  position: relative;
-  overflow: hidden;
-}
-.zg-final::before {
-  content: '';
-  position: absolute;
-  top: -100px; right: -100px;
-  width: 300px; height: 300px;
-  background: radial-gradient(circle, var(--zg-honey) 0%, transparent 70%);
-  opacity: 0.15;
-  border-radius: 50%;
-}
-.zg-final h2 {
-  color: var(--zg-warm-1);
-  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-  margin-bottom: 14px;
-  position: relative;
-  z-index: 2;
-}
-.zg-final p {
-  font-size: 1.1rem;
-  margin: 0 auto 30px;
-  max-width: 540px;
-  color: rgba(255, 249, 240, 0.85);
-  position: relative;
-  z-index: 2;
-}
-.zg-final .zg-cta-row {
-  justify-content: center;
-  position: relative;
-  z-index: 2;
-}
-.zg-page .zg-final a.zg-btn-primary,
-.zg-page .zg-final a.zg-btn-primary:visited,
-.zg-page .zg-final a.zg-btn-primary:hover {
-  background: #F5B945 !important;
-  color: #3A3128 !important;
-}
-.zg-page .zg-final a.zg-btn-secondary,
-.zg-page .zg-final a.zg-btn-secondary:visited,
-.zg-page .zg-final a.zg-btn-secondary:hover {
-  background: #FFF9F0 !important;
-  color: #3A3128 !important;
-}
-
-/* ============= Footer mini ============= */
-.zg-footer {
-  text-align: center;
-  padding: 30px 28px 40px;
-  font-size: 0.9rem;
-  color: var(--zg-ink-soft);
-}
-.zg-footer a { color: var(--zg-coral); font-weight: 600; }
-
-/* ============= Responsive ============= */
-@media (max-width: 880px) {
-  .zg-hero-inner { grid-template-columns: 1fr; gap: 50px; }
-  .zg-hero-visual { min-height: auto; max-width: 360px; margin: 0 auto; }
-  .zg-hero-zisa { max-width: 320px; }
-  .zg-section { padding: 70px 0; }
-  .zg-hero { padding: 60px 0 80px; }
-}
-@media (max-width: 540px) {
-  .zg-wrap { padding: 0 18px; }
-  .zg-cta-row { flex-direction: column; }
-  .zg-btn { width: 100%; }
-  .zg-final { margin: 40px 12px; padding: 60px 24px; }
-  .zg-price { padding: 30px 24px; }
-}
-
-/* ============= Sticky navigatie ============= */
-.zg-stickynav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 999;
-  background: rgba(255, 252, 246, 0.95);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--zg-line);
-  padding: 12px 0;
-  box-shadow: 0 2px 12px rgba(150, 110, 60, 0.04);
-}
-/* Spacer zodat de hero niet onder de balk verdwijnt */
-.zg-page {
-  padding-top: 58px;
-}
-@media (max-width: 580px) {
-  .zg-page {
-    padding-top: 76px; /* meer ruimte voor 2 regels op smartphone */
-  }
-}
-.zg-stickynav-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-.zg-stickynav-brand {
-  font-family: 'Fraunces', serif;
-  font-weight: 700;
-  font-size: 1rem;
-  color: var(--zg-ink);
-  white-space: nowrap;
-}
-.zg-stickynav-brand em {
-  font-style: normal;
-  color: var(--zg-coral);
-  font-weight: 600;
-}
-.zg-stickynav-links {
-  display: flex;
-  gap: 24px;
-  align-items: center;
-}
-.zg-page a.zg-stickynav-links > a,
-.zg-stickynav-links a {
-  font-size: 0.93rem;
-  font-weight: 600;
-  color: var(--zg-ink-soft) !important;
-  text-decoration: none !important;
-  padding: 6px 4px;
-  position: relative;
-  transition: color 0.2s;
-}
-.zg-stickynav-links a::after {
-  content: '';
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  width: 0;
-  height: 2px;
-  background: var(--zg-coral);
-  transition: width 0.2s, left 0.2s;
-}
-.zg-stickynav-links a:hover {
-  color: var(--zg-ink) !important;
-}
-.zg-stickynav-links a:hover::after {
-  width: 100%;
-  left: 0;
-}
-@media (max-width: 760px) {
-  .zg-stickynav-brand { font-size: 0.88rem; }
-  .zg-stickynav-links { gap: 12px; }
-  .zg-stickynav-links a { font-size: 0.8rem; padding: 4px 2px; }
-}
-@media (max-width: 580px) {
-  .zg-stickynav-brand { display: none; }
-  .zg-stickynav-inner { justify-content: center; }
-  .zg-stickynav-links { gap: 10px; flex-wrap: wrap; justify-content: center; }
-}
-/* Zorg dat anchor-links niet onder de sticky nav verdwijnen */
-section[id], #zg-prijzen {
-  scroll-margin-top: 80px;
-}
-
-
-/* ============= Contact-sectie ============= */
-.zg-contact-box {
-  background: white;
-  border-radius: 24px;
-  padding: 60px 50px;
-  box-shadow: var(--zg-shadow-lg);
-  text-align: center;
-  max-width: 680px;
-  margin: 0 auto;
-}
-.zg-contact-emoji {
-  font-size: 3rem;
-  margin-bottom: 12px;
-  line-height: 1;
-}
-.zg-contact-box h2 {
-  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
-  margin-bottom: 18px;
-}
-.zg-contact-box p {
-  color: var(--zg-ink-soft);
-  font-size: 1.05rem;
-  line-height: 1.65;
-  margin-bottom: 28px;
-}
-.zg-page a.zg-contact-btn,
-.zg-page a.zg-contact-btn:visited {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  background: var(--zg-ink) !important;
-  color: var(--zg-warm-1) !important;
-  padding: 16px 32px;
-  border-radius: 14px;
-  font-weight: 600 !important;
-  font-size: 1.05rem;
-  text-decoration: none !important;
-  box-shadow: 0 4px 14px rgba(58, 49, 40, 0.2);
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.zg-page a.zg-contact-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px rgba(58, 49, 40, 0.3);
-}
-.zg-contact-email {
-  margin-top: 22px !important;
-  font-size: 0.92rem !important;
-  margin-bottom: 0 !important;
-}
-.zg-contact-email strong {
-  color: var(--zg-coral);
-  font-weight: 600;
-}
-@media (max-width: 600px) {
-  .zg-contact-box { padding: 45px 28px; }
-}
-
-/* Contact-knop in sticky-nav uitgelicht */
-.zg-stickynav-links .zg-stickynav-contact {
-  background: var(--zg-ink);
-  color: var(--zg-warm-1) !important;
-  padding: 6px 14px !important;
-  border-radius: 999px;
-  transition: background 0.2s;
-}
-.zg-stickynav-links .zg-stickynav-contact:hover {
-  background: #2A2218;
-  color: var(--zg-warm-1) !important;
-}
-.zg-stickynav-links .zg-stickynav-contact::after {
-  display: none !important;
-}
-
-/* Zisa Spelen â€” nieuwe PRO-highlight */
-.zg-play-highlight{background:linear-gradient(135deg,#fffaf0 0%,#eef9ff 100%)}
-.zg-play-card{display:grid;grid-template-columns:minmax(0,.9fr) minmax(420px,1.1fr);gap:46px;align-items:center;padding:34px;border:1px solid #dce8ee;border-radius:32px;background:rgba(255,255,255,.92);box-shadow:0 22px 55px rgba(30,72,94,.12)}
-.zg-play-copy h2{margin:10px 0 14px}.zg-play-lead{color:var(--zg-muted);font-size:1.08rem;line-height:1.65}.zg-play-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;background:#e9f8f0;color:#08764a;font-weight:800;font-size:.83rem}
-.zg-play-points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.zg-play-point{display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid #e4edf2;border-radius:15px;background:#fff;color:#4f6879;line-height:1.4;font-size:.9rem}.zg-play-point span{font-size:1.25rem}.zg-play-point strong{display:block;color:var(--zg-ink);margin-bottom:2px}
-.zg-play-note{margin:0 0 20px;padding:12px 14px;border-radius:14px;background:#fff5da;color:#725315;font-size:.88rem;line-height:1.45}.zg-play-visual{overflow:hidden;border-radius:24px;background:#eaf6fb;box-shadow:0 14px 34px rgba(24,69,94,.16)}.zg-play-visual img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-@media(max-width:950px){.zg-play-card{grid-template-columns:1fr;gap:26px;padding:26px}.zg-play-visual{order:-1}}@media(max-width:600px){.zg-play-card{padding:18px;border-radius:22px}.zg-play-points{grid-template-columns:1fr}}
-/* De kaart toont de prijs. Dezelfde informatie blijft als tekst beschikbaar. */
-.zg-prices .zg-price {padding:24px 16px;min-width:0}
-.zg-prices .zg-price-illu {width:100%;height:auto;max-width:356px;margin:0 auto 12px;filter:none}
-.zg-prices .zg-price h3,.zg-prices .zg-price-amount {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.zg-prices .zg-price-illu {border-radius:20px}
-@media(max-width:420px){.zg-pricing .zg-prices {grid-template-columns:minmax(0,1fr)}}
-</style>
+  <link rel="icon" href="https://zisa-startprenten.pages.dev/zisa-tools-32.png" type="image/png">
+<link rel="stylesheet" href="demohout.css?v=1">
 </head>
 <body>
 
@@ -1095,7 +15,7 @@ section[id], #zg-prijzen {
   <!-- ============ STICKY NAV ============ -->
   <nav class="zg-stickynav" id="zg-stickynav">
     <div class="zg-wrap zg-stickynav-inner">
-      <span class="zg-stickynav-brand">🦓 Zisa Tools <em>PRO</em></span>
+      <span class="zg-stickynav-brand"><img class="mascotte" src="https://zisa-startprenten.pages.dev/zisa-tools-192.png" alt=""><span class="woord"><span class="sr">Zisa Tools</span><img src="https://zisa-startprenten.pages.dev/1-Z-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/2-i-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/3-s-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/4-a-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/5-T-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/6-o-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/7-o-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/8-l-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/9-s-voor.webp" alt=""></span><em>PRO</em></span>
       <div class="zg-stickynav-links">
         <a href="#zg-waarom">Waarom?</a>
         <a href="#zg-spelen">Zisa Spelen</a>
@@ -1134,7 +54,11 @@ section[id], #zg-prijzen {
         </div>
 
         <div class="zg-hero-visual" aria-hidden="true">
-          <img src="zisa.png" alt="" class="zg-hero-zisa">
+          <div class="plank">
+            <div class="woord"><img src="https://zisa-startprenten.pages.dev/1-Z-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/2-i-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/3-s-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/4-a-voor.webp" alt=""></div>
+            <div class="woord"><img src="https://zisa-startprenten.pages.dev/5-T-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/6-o-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/7-o-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/8-l-voor.webp" alt=""><img src="https://zisa-startprenten.pages.dev/9-s-voor.webp" alt=""></div>
+            <img class="stempel" src="https://zisa-startprenten.pages.dev/brandstempel.png" alt="">
+          </div>
         </div>
       </div>
     </div>
@@ -1250,25 +174,25 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">🟦</span>Rekenvierkant</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🛤️</span>Rekenweg</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔺</span>Rekenpiramide</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🎨</span>Reken en kleur</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🟧</span>Rekenrooster</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔻</span>Rekendriehoek</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">⭕</span>Rekencirkel</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📘</span>Bundel bewerkingen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔢</span>Bundel getalinzicht</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">✏️</span>Werkblad cijferen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">💰</span>Geld oefenen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📐</span>Bundel meetkunde</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">💕</span>Verliefde harten</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">⚡</span>Tempotoetsen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🏃</span>Loopspel</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🌀</span>Rekenspellen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📐</span>MAB en schema</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🏃</span>Rekenavonturen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔢</span>Splitsmachine</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/09-Rekenvierkant.webp" alt=""></span>Rekenvierkant</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/08-Rekenweg.webp" alt=""></span>Rekenweg</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/10-Rekenpiramide.webp" alt=""></span>Rekenpiramide</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/07-Reken-en-kleur.webp" alt=""></span>Reken en kleur</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/13-Rekenrooster.webp" alt=""></span>Rekenrooster</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/11-Rekendriehoek.webp" alt=""></span>Rekendriehoek</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/12-Rekencirkel.webp" alt=""></span>Rekencirkel</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/01-Bundel-bewerkingen.webp" alt=""></span>Bundel bewerkingen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/03-Bundel-getalinzicht.webp" alt=""></span>Bundel getalinzicht</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/04-Werkblad-cijferen.webp" alt=""></span>Werkblad cijferen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/05-Geld-oefenen.webp" alt=""></span>Geld oefenen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/06-Bundel-meetkunde.webp" alt=""></span>Bundel meetkunde</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/17-Verliefde-harten.webp" alt=""></span>Verliefde harten</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/02-Tempotoetsen.webp" alt=""></span>Tempotoetsen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/15-Loopspel.webp" alt=""></span>Loopspel</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/14-Rekenspellen.webp" alt=""></span>Rekenspellen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/18-MAB-en-schema.webp" alt=""></span>MAB en schema</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/1-Rekenoefeningen/16-Rekenavonturen.webp" alt=""></span>Rekenavonturen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="voorbeelden/assets/tool-splitsmachine.svg" alt=""></span>Splitsmachine</div>
             </div>
           </div>
         </details>
@@ -1282,19 +206,19 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">🔍</span>Woordzoeker</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📋</span>Kruiswoordpuzzel</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔤</span>Lettercode</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📜</span>Geheime boodschap</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🎮</span>Lettertetris</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🎯</span>Galgje</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📖</span>Leesspel – eigen woorden</div>
-              <div class="zg-tool" title="Leesbundels per leescategorie, papieren leesspelletjes, werkbladen en Zisa’s Flitsfeest"><span class="zg-tool-emoji">⚡</span>Leesbooster</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🃏</span>Leeskaartjes per AVI</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">✍️</span>Handschrift</div>
-              <div class="zg-tool" data-tool-name="Spelling"><span class="zg-tool-emoji">🔤</span>Bundel spelling</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📚</span>Bundel taalsystematiek</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📖</span>Zisa Lezen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/08-Woordzoeker.webp" alt=""></span>Woordzoeker</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/09-Kruiswoordpuzzel.webp" alt=""></span>Kruiswoordpuzzel</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/11-Lettercode.webp" alt=""></span>Lettercode</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/10-Geheime-boodschap.webp" alt=""></span>Geheime boodschap</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/12-Lettertetris.webp" alt=""></span>Lettertetris</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/13-Galgje.webp" alt=""></span>Galgje</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/06-Leesspel-eigen-woorden.webp" alt=""></span>Leesspel – eigen woorden</div>
+              <div class="zg-tool" title="Leesbundels per leescategorie, papieren leesspelletjes, werkbladen en Zisa’s Flitsfeest"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/03-Leesbooster.webp" alt=""></span>Leesbooster</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/05-Leeskaartjes-per-AVI.webp" alt=""></span>Leeskaartjes per AVI</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/07-Handschrift.webp" alt=""></span>Handschrift</div>
+              <div class="zg-tool" data-tool-name="Spelling"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/02-Bundel-spelling.webp" alt=""></span>Bundel spelling</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/01-Bundel-taalsystematiek.webp" alt=""></span>Bundel taalsystematiek</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/2-Taal-en-letters/04-Zisa-Lezen.webp" alt=""></span>Zisa Lezen</div>
             </div>
           </div>
         </details>
@@ -1308,12 +232,12 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">🔢</span>Sudoku</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔎</span>Zoek de verschillen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🌀</span>Doolhof</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🐍</span>Slangendoolhof</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">⬡</span>Hexagonaal raster</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">👤</span>Schaduw</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/3-Puzzels-en-logica/01-Sudoku.webp" alt=""></span>Sudoku</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/3-Puzzels-en-logica/03-Zoek-de-verschillen.webp" alt=""></span>Zoek de verschillen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/3-Puzzels-en-logica/02-Doolhof.webp" alt=""></span>Doolhof</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/3-Puzzels-en-logica/04-Slangendoolhof.webp" alt=""></span>Slangendoolhof</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/3-Puzzels-en-logica/06-Hexagonaal-raster.webp" alt=""></span>Hexagonaal raster</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/3-Puzzels-en-logica/07-Schaduw.webp" alt=""></span>Schaduw</div>
             </div>
           </div>
         </details>
@@ -1327,15 +251,15 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">📍</span>Punttekening</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🟦</span>Pixelart</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🏗️</span>Bouwplaten</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">💻</span>Coderen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🧱</span>Blokkenbouwsels</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🧩</span>Pentomino Studio</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🗺️</span>Plattegrond</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🎨</span>Zisa’s tekenwereld</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🎵</span>Zisa Muziekatelier</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/05-Punttekening.webp" alt=""></span>Punttekening</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/03-Pixelart.webp" alt=""></span>Pixelart</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/08-Bouwplaten.webp" alt=""></span>Bouwplaten</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/04-Coderen.webp" alt=""></span>Coderen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/06-Blokkenbouwsels.webp" alt=""></span>Blokkenbouwsels</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/07-Pentomino-Studio.webp" alt=""></span>Pentomino Studio</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/09-Plattegrond.webp" alt=""></span>Plattegrond</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/02-Zisa-s-tekenwereld.webp" alt=""></span>Zisa’s tekenwereld</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/4-Creatief-en-bouwen/01-Zisa-Muziekatelier.webp" alt=""></span>Zisa Muziekatelier</div>
             </div>
           </div>
         </details>
@@ -1349,11 +273,11 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">🎰</span>Bingo</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🔴</span>Vier op een rij</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🎡</span>Rad</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📱</span>QR-generator</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🦓</span>Zisa Spelen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/5-Spelvormen/01-Bingo.webp" alt=""></span>Bingo</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/5-Spelvormen/02-Vier-op-een-rij.webp" alt=""></span>Vier op een rij</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/5-Spelvormen/03-Rad.webp" alt=""></span>Rad</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/5-Spelvormen/04-QR-generator.webp" alt=""></span>QR-generator</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/5-Spelvormen/05-Zisa-Spelen.webp" alt=""></span>Zisa Spelen</div>
             </div>
           </div>
         </details>
@@ -1361,8 +285,8 @@ section[id], #zg-prijzen {
         <details class="zg-cat zg-c-wereld">
           <summary><span class="zg-cat-icon">🌍</span><span class="zg-cat-name">Wereldoriëntatie</span><span class="zg-cat-count">2 tools</span><span class="zg-cat-arrow">+</span></summary>
           <div class="zg-cat-body"><p>Samen kijken, ontdekken en vertellen op het digibord. Verken landen en de binnenkant van de aarde met Onze wereldbol. Ontdek met Zon en planeten het zonnestelsel, dag en nacht, de maan en verduisteringen.</p><div class="zg-tools">
-            <div class="zg-tool"><span class="zg-tool-emoji">🌍</span>Onze wereldbol</div>
-            <div class="zg-tool"><span class="zg-tool-emoji">☀️</span>Zon en planeten</div>
+            <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/6-Wereldorientatie/01-Onze-wereldbol.webp" alt=""></span>Onze wereldbol</div>
+            <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/6-Wereldorientatie/02-Zon-en-planeten.webp" alt=""></span>Zon en planeten</div>
           </div></div>
         </details>
 
@@ -1375,10 +299,10 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">🕐</span>Bundel kloklezen</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">📅</span>Bundel kalenders</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">⏱️</span>Timer</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🕐</span>Bordklok</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/7-Tijd-en-klok/02-Bundel-kloklezen.webp" alt=""></span>Bundel kloklezen</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/7-Tijd-en-klok/03-Bundel-kalenders.webp" alt=""></span>Bundel kalenders</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/7-Tijd-en-klok/04-Timer.webp" alt=""></span>Timer</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/7-Tijd-en-klok/01-Bordklok.webp" alt=""></span>Bordklok</div>
             </div>
           </div>
         </details>
@@ -1392,10 +316,10 @@ section[id], #zg-prijzen {
           </summary>
           <div class="zg-cat-body">
             <div class="zg-tools">
-              <div class="zg-tool"><span class="zg-tool-emoji">📚</span>Opvolging huistaken</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">✅</span>Takenbord</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🗓️</span>Planbord</div>
-              <div class="zg-tool"><span class="zg-tool-emoji">🤫</span>Stiltemeter</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/8-Klasmanagement/04-Opvolging-huistaken.webp" alt=""></span>Opvolging huistaken</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/8-Klasmanagement/03-Takenbord.webp" alt=""></span>Takenbord</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/8-Klasmanagement/02-Planbord.webp" alt=""></span>Planbord</div>
+              <div class="zg-tool"><span class="zg-tool-emoji"><img loading="lazy" src="https://zisa-startprenten.pages.dev/tools/8-Klasmanagement/01-Stiltemeter.webp" alt=""></span>Stiltemeter</div>
             </div>
             <div class="zg-cat-note">
               <span>🔒</span>
@@ -1427,7 +351,7 @@ section[id], #zg-prijzen {
 
         <div class="zg-discover-card">
           <div class="zg-discover-main">
-            <div class="zg-discover-icon"><img src="zisa.png" alt="Zisa toont de verschillende mogelijkheden van Zisa Tools"></div>
+            <div class="zg-discover-icon"><img src="https://zisa-startprenten.pages.dev/zisa-tools-192.png" alt="Zisa toont de verschillende mogelijkheden van Zisa Tools"></div>
             <div class="zg-discover-copy">
               <h3>Maak eerst iets waar je trots op bent</h3>
               <p>Stel oefeningen samen, pas opdrachten aan en bekijk het resultaat. Je kunt rustig blijven verkennen; alleen downloaden heeft duidelijke gratis grenzen.</p>
@@ -1608,7 +532,7 @@ section[id], #zg-prijzen {
   <section class="zg-section zg-cream" id="zg-contact">
     <div class="zg-wrap">
       <div class="zg-contact-box">
-        <div class="zg-contact-emoji">🦓</div>
+        <img class="zg-contact-emoji" src="https://zisa-startprenten.pages.dev/zisa-tools-192.png" alt="">
         <h2>Een vraag? Stuur gerust een mailtje.</h2>
         <p>
           Twijfel je welk pakket past voor jouw klas of school? Heb je een specifieke vraag over de tools, of denk je aan een groepsaankoop met collega's?

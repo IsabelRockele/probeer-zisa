@@ -1,0 +1,174 @@
+@font-face{font-family:Comfortaa;src:url(https://tools.jufzisa.be/comfortaa-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Nunito;src:url(https://tools.jufzisa.be/assets/fonts/Nunito-Variable.ttf) format("truetype");font-weight:200 1000;font-display:swap}
+*,:before,:after{box-sizing:border-box}
+body{margin:0;background:#fffbf5;color:#123f40;font:17px/1.53 Nunito,sans-serif}
+.zg-page{
+ --eik:url(https://zisa-startprenten.pages.dev/eik.webp);
+ --druk:inset 0 0 0 3px #ffffff57,inset 0 2px 3px #fffa,0 2px #ebceaa,0 4px #b88a5e,0 8px 14px #71360414;
+ --kaart:inset 0 1px 3px white,0 2px #ebd0ab,0 4px #b88b60,0 8px 18px #73480311;
+ --mint:#bce4d9;--geel:#ffdc91;--roze:#f4c9d1;--lila:#d8c8e9;--blauw:#bee4f5;--perzik:#ffcbaa
+}
+h1,h2,h3,.zg-cat-name{font:700 1.24rem/1.32 Comfortaa,sans-serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,3.55vw,3.3rem);letter-spacing:-.035em;line-height:1.16}
+h1 em{display:block;color:#20736b;font-style:normal}
+h2{font-size:clamp(1.55rem,2.7vw,2.25rem)}
+a{color:#145c58;text-underline-offset:3px}
+a,summary{-webkit-tap-highlight-color:transparent;transition:transform .15s,filter .15s}
+a:focus-visible,summary:focus-visible{outline:3px solid #16655d;outline-offset:4px}
+p{margin:12px 0 0;text-wrap:pretty}
+img{display:block;max-width:100%}
+.zg-wrap,.zg-final{width:min(1180px,93%);margin:auto}
+.sr,.zg-price h3,.zg-price-amount{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.zg-section,.zg-pricing{padding:clamp(35px,5vw,68px) 0}
+.zg-section-header{max-width:770px;margin:0 auto 34px;text-align:center}
+.zg-section-lead,.zg-hero-lead,.zg-play-lead{font-size:1.08em;color:#345655}
+.zg-eyebrow,.zg-play-badge,.zg-pill{font-weight:850;font-size:.81rem;letter-spacing:.07em;color:#24655f;text-transform:uppercase;display:inline-block;margin-bottom:12px}
+.zg-eyebrow:before,.zg-eyebrow:after{content:"";display:inline-block;width:clamp(16px,4vw,70px);height:2px;background:#edbc7b;vertical-align:middle;margin:0 10px}
+.zg-cream,.zg-soft{background:#f9f3ea;border-block:1px solid #eee2d1}
+/* Merk en navigatie */
+.zg-stickynav{position:sticky;top:0;background:#fffbf5;z-index:5;border-bottom:1px solid #ebddcd}
+section[id]{scroll-margin-top:94px}
+.zg-stickynav-inner,.zg-stickynav-brand,.woord,.zg-stickynav-links,.zg-cta-row,.zg-hero-note,.zg-discover-points{display:flex;align-items:center;gap:10px}
+.zg-stickynav-inner{width:min(1400px,96%);justify-content:space-between;padding:11px 0 14px}
+.zg-stickynav-brand{gap:7px;flex:none}
+.mascotte{width:66px}
+.woord{height:22px;gap:1%;width:150px;justify-content:center;filter:drop-shadow(0 2px 1px #70431955)}
+.woord img{height:100%;width:auto;min-width:0;object-fit:contain;transform:rotate(-4deg)}
+.woord img:nth-of-type(even){transform:rotate(3deg)}
+.zg-stickynav-brand .woord img:nth-of-type(5){margin-left:5%}
+.zg-stickynav-links{flex-wrap:wrap;justify-content:center}
+.zg-stickynav-links a,.zg-stickynav-brand em,.zg-btn,.zg-price-cta,.zg-discover-button,.zg-contact-btn,.zg-cat summary,.zg-feature-icon,.zg-faq-item summary{
+ color:#123f40;font-weight:850;text-decoration:none;background:var(--c,var(--mint)) var(--eik) center/cover;background-blend-mode:soft-light;
+ box-shadow:var(--druk);border:1px solid #92613645;border-radius:15px;text-align:center;padding:11px 19px;display:inline-block
+}
+.zg-stickynav-links a,.zg-stickynav-brand em{padding:10px clamp(9px,1vw,17px);font-size:.94rem}
+.zg-stickynav-brand em{font:900 .89rem Nunito,sans-serif;letter-spacing:.05em;padding:6px 10px;border-radius:11px}
+.zg-stickynav-links a:nth-child(2),.zg-price:nth-child(3) a,.zg-feature:nth-child(4n){--c:var(--lila)}
+.zg-stickynav-links a:nth-child(3),.zg-feature:nth-child(4n+3){--c:var(--blauw)}
+.zg-stickynav-links a:nth-child(5),.zg-stickynav-brand em,.zg-btn-primary,.zg-price:first-child a,.zg-discover-button,.zg-feature:first-child{--c:var(--geel)}
+.zg-stickynav-links a:nth-child(6),.zg-feature:nth-child(4n+2){--c:var(--roze)}
+.zg-stickynav-links a:last-child{--c:var(--perzik)}
+.zg-cta-row,.zg-hero-note,.zg-discover-points{flex-wrap:wrap;gap:15px;margin-top:22px}
+.zg-hero-note,.zg-discover-points{font-size:.88rem;font-weight:700}
+.zg-page :is(a[class],.zg-stickynav-links a,summary):hover{filter:brightness(1.035);transform:translateY(-2px)}
+.zg-page :is(a[class],.zg-stickynav-links a,summary):active{transform:translateY(2px)}
+/* Houten welkomstbord */
+.zg-hero-inner,.zg-play-card{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+.zg-hero-inner{padding:clamp(36px,5vw,74px) 0;border-bottom:1px solid #e8d6bf}
+.zg-pill{background:#e2f2eb;padding:6px 13px;border-radius:20px;letter-spacing:.02em;text-transform:none;font-size:.95rem}
+.zg-pill-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#428878;margin-right:5px}
+.plank,.zg-final,.zg-try{position:relative;background:#ffdda0 var(--eik) center/100% 100%;border:1px solid #eabe83;border-radius:32px;box-shadow:inset 0 4px 6px #fff9,inset 0 -4px 5px #ad672552,0 5px #cb8e4d,0 9px #a86932,0 16px 21px #99531829}
+.plank:before,.zg-final:before,.zg-try:before{content:"";position:absolute;inset:14px;border:2px solid #d8a26966;border-radius:21px;box-shadow:inset 0 3px 4px #9f5a222e,0 2px 1px #fff8;pointer-events:none}
+.plank{aspect-ratio:1.62;display:grid;place-content:center;justify-items:center;container-type:inline-size}
+.plank .woord{width:72cqw;height:20cqw;gap:1cqw;filter:drop-shadow(0 .75cqw 0 #74411f90) drop-shadow(.4cqw 1cqw .65cqw #6b3b2e88)}
+.plank .woord:first-child{transform:rotate(-3deg) translateY(-4%)}
+.plank .woord:nth-child(2){transform:rotate(2deg)}
+.stempel{position:absolute;bottom:8%;right:5%;width:8%;opacity:.72;mix-blend-mode:multiply}
+/* Stappen, voordelen en spelen */
+.zg-grid-3,.zg-prices,.zg-tools,.zg-play-points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#zg-waarom .zg-grid-3{grid-template-columns:repeat(4,minmax(0,1fr))}
+.zg-feature,.zg-tool,.zg-price,.zg-play-card,.zg-discover-card,.zg-contact-box{border:1px solid #e6d3bc;border-radius:22px;box-shadow:var(--kaart);padding:24px;background:#fffefa}
+.zg-feature{background:linear-gradient(170deg,#fffefa 32%,#ffffff75),var(--c);text-align:center}
+.zg-feature-icon{font:700 24px Comfortaa,sans-serif;min-width:56px;margin-bottom:21px}
+.zg-feature p,.zg-play-point,.zg-price-sub,.zg-price-list,.zg-faq-body{color:#375353;font-size:1rem}
+.zg-play-card{gap:32px;padding:clamp(18px,3vw,42px);background:linear-gradient(130deg,#fffcf6 35%,#e0f1eb)}
+.zg-play-visual{margin:0}
+.zg-play-visual img{width:100%;border-radius:18px;box-shadow:var(--kaart)}
+.zg-play-points{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.zg-play-point{display:flex;gap:6px;font-size:.94rem}
+.zg-play-point strong{display:block;color:#123f40}
+.zg-play-note,.zg-cat-note,.zg-cat-bottom{background:#fff0cc;padding:14px 18px;border-radius:15px;margin:24px 0;font-size:.95rem}
+
+/* Categorieën en voorbeelden */
+.zg-c-reken{--c:var(--geel);--pos:0 0}
+.zg-c-taal{--c:var(--roze);--pos:33.333% 0}
+.zg-c-puzzel{--c:#bce0ce;--pos:66.667% 0}
+.zg-c-creatief{--c:var(--lila);--pos:100% 0}
+.zg-c-spel{--c:var(--perzik);--pos:0 100%}
+.zg-c-wereld{--c:var(--blauw);--pos:33.333% 100%}
+.zg-c-tijd{--c:#ffe59d;--pos:66.667% 100%}
+.zg-c-klas{--c:var(--mint);--pos:100% 100%}
+details{margin:0 0 16px}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.zg-cat summary,.zg-faq-item summary{display:flex;align-items:center;text-align:left;gap:14px;width:100%;min-height:60px;border-radius:18px}
+.zg-cat-icon{flex:none;width:39px;height:39px;font-size:0;background:url(https://zisa-startprenten.pages.dev/blad.webp) var(--pos)/400% 200% no-repeat;mix-blend-mode:multiply}
+.zg-cat-name{flex:1}
+.zg-cat-count{background:#fffc;border-radius:20px;font-size:.84rem;padding:4px 11px;white-space:nowrap}
+.zg-faq-item summary:after{content:"+";margin-left:auto}
+.zg-cat-arrow,.zg-faq-item summary:after{font-size:1.55rem;line-height:1}
+details[open] .zg-cat-arrow,.zg-faq-item[open] summary:after{transform:rotate(45deg)}
+.zg-tools{grid-template-columns:repeat(auto-fill,minmax(min(158px,100%),1fr));gap:18px 14px;padding:24px 2px 15px}
+.zg-tool{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 0 12px;gap:9px;overflow:hidden;font-weight:800;text-decoration:none;color:#123f40;line-height:1.25;background:linear-gradient(170deg,#fffe,#ffffff50),var(--c)}
+.zg-tool-emoji{width:100%;display:grid;place-items:center;height:132px;padding:8px;background:linear-gradient(135deg,#fff,#fff9e9);border-bottom:1px solid #90602333;font-size:48px}
+.zg-tool-emoji img{width:100%;height:116px;object-fit:contain;mix-blend-mode:multiply}
+.zg-tool-example-arrow{font-size:.84rem;margin-top:auto;border-radius:12px;padding:3px 12px;background:#fffc;color:#18554e}
+.zg-cat-bottom{background:#e2f2eb;text-align:center}
+.zg-cat-note{display:flex;gap:8px}
+/* Ontdek, prijzen en contact */
+.zg-try,.zg-final{padding:clamp(28px,5vw,62px)}
+.zg-discover-card,.zg-discover-main{display:flex;align-items:center;gap:18px}
+.zg-discover-icon{flex:0 0 110px}
+.zg-discover-button{flex:none}
+.zg-price{display:flex;flex-direction:column;padding:18px}
+.zg-price-illu{width:100%;max-width:356px;margin:0 auto;border-radius:18px}
+.zg-price-list{padding:0;list-style:none;margin:12px 0 22px}
+.zg-price-list li{padding:7px 0;border-top:1px solid #eee2d1}
+.zg-price-list li:before{content:"✓";color:#16655d;margin-right:8px}
+.zg-price-cta{margin-top:auto}
+.zg-faq,.zg-contact-box{max-width:890px;margin:auto}
+.zg-faq-item:nth-child(3n+2){--c:#ffe3aa}
+.zg-faq-item:nth-child(3n){--c:#e4d7f0}
+.zg-faq-body{padding:24px 18px 12px}
+.zg-final,.zg-contact-box,.zg-footer{text-align:center}
+.zg-final p,.zg-contact-box p{max-width:690px;margin:12px auto}
+.zg-final .zg-cta-row{justify-content:center}
+.zg-contact-emoji{width:94px;margin:0 auto 15px}
+.zg-contact-btn{margin:12px 0}
+.zg-contact-email{overflow-wrap:anywhere}
+.zg-footer{padding:24px;font-weight:700}
+@media(max-width:1250px){
+ .zg-stickynav-links a{font-size:.86rem;padding:9px}
+ .zg-stickynav-links{gap:7px}
+}
+@media(max-width:1100px){
+ .zg-stickynav{position:static}
+ section[id]{scroll-margin-top:12px}
+ .zg-stickynav-inner,.zg-discover-card{flex-direction:column}
+ #zg-waarom .zg-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .zg-play-card{grid-template-columns:1fr}
+ .zg-play-visual{max-width:560px;margin:auto}
+ .zg-price{padding:12px}
+}
+@media(max-width:850px){
+ .zg-hero-inner{grid-template-columns:1fr;gap:34px;text-align:center}
+ .zg-hero-visual{order:-1;width:min(460px,95%);margin:auto}
+ .zg-hero-note,.zg-cta-row{justify-content:center}
+ .zg-grid-3,.zg-prices{grid-template-columns:1fr}
+ .zg-price{width:min(100%,425px);margin:auto;padding:20px}
+}
+@media(max-width:620px){
+ body{font-size:16px}
+ .zg-stickynav-links{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 6px;width:100%}
+ .zg-stickynav-links a{padding:10px 3px;font-size:.81rem;line-height:1.2;height:100%;align-content:center}
+ .zg-stickynav-links a:nth-child(4),.zg-stickynav-links a:nth-child(6){grid-column:span 2}
+ .zg-stickynav-inner{gap:6px;padding-top:5px}
+ .zg-hero-inner{padding-top:22px}
+ .zg-hero-visual{width:min(320px,92%)}
+ .zg-hero-note,.zg-discover-points{gap:6px;justify-content:center}
+ .zg-cta-row a,.zg-discover-button{width:100%}
+ .zg-feature,.zg-contact-box,.zg-discover-card{padding:18px}
+ .zg-play-points,#zg-waarom .zg-grid-3{grid-template-columns:1fr}
+ .zg-tools{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 9px}
+ .zg-tool{font-size:.92rem;overflow-wrap:anywhere}
+ .zg-cat summary,.zg-faq-item summary{gap:8px;padding:10px}
+ .zg-cat-name{font-size:.97rem;overflow-wrap:anywhere}
+ .zg-cat-count{font-size:.75rem;padding:3px 6px}
+ .zg-cat-icon{width:29px;height:29px}
+ .zg-discover-main{flex-direction:column;text-align:center}
+ .zg-discover-icon{width:90px;flex:auto}
+ .zg-eyebrow:before,.zg-eyebrow:after{display:none}
+ .zg-try:before,.plank:before,.zg-final:before{inset:9px}
+}
+@media(prefers-reduced-motion:reduce){a,summary{transition:none}}
+@media print{.zg-stickynav{display:none}.zg-price,.zg-tool,.zg-feature,.zg-faq-item{break-inside:avoid}}
