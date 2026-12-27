@@ -7,6 +7,16 @@
   <meta name="description" content="Maak oefenbundels, werkbladen, spellen, puzzels en visuele klasmaterialen met de leerkrachtentoolbox van juf Zisa. Voor alle onderwijsnetten bruikbaar.">
   <link rel="icon" href="https://zisa-startprenten.pages.dev/zisa-tools-32.png" type="image/png">
 <link rel="stylesheet" href="demohout.css?v=1">
+<style>
+.zg-tool-labels{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:5px;padding:0 4px;margin-top:auto}
+.zg-tool-labels span{display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:20px;
+ font:800 13px/1.2 Nunito,sans-serif;color:#594127;background:linear-gradient(#fffdf7,#ffedca);
+ border:1px solid #dbbb8d;box-shadow:inset 0 1px #fffd,0 1px 2px #285b4a12}
+.zg-tool-labels .digibord{color:#204964;background:linear-gradient(#f2faff,#cee7fa);border-color:#9bbfda}
+.zg-tool-labels .ipad-label{color:#144e49;background:linear-gradient(#e7f8ef,#bfe8dc);border-color:#90c6b7}
+.zg-tool-labels svg{width:13px;height:16px}
+.zg-tool-labels + .zg-tool-example-arrow{margin-top:0}
+</style>
 </head>
 <body>
 
@@ -581,6 +591,29 @@
       'Bundel kloklezen':'bundel-kloklezen','Bundel kalenders':'bundel-kalenders','Timer':'timer',
       'Opvolging huistaken':'opvolging-huistaken','Takenbord':'takenbord','Planbord':'planbord'
     };
+    const vormen = {
+      Werkblad: ['tempotoetsen','werkblad-cijferen','bundel-geld','reken-en-kleur','rekenweg','rekenvierkant',
+        'rekenpiramide','rekendriehoek','rekencirkel','rekenrooster','verliefde-harten','leesbooster','handschrift',
+        'spelling','woordzoeker','kruiswoordpuzzel','geheime-boodschap','lettercode','lettertetris','sudoku',
+        'zoek-de-verschillen','doolhof','slangendoolhof','hexagonaal-raster','schaduw','punttekening','pixelart',
+        'coderen','blokkenbouwsels','plattegrond'],
+      Bundel: ['bundel-taalsystematiek','bundel-bewerkingen','bundel-getalinzicht','bundel-meetkunde',
+        'bundel-kloklezen','bundel-kalenders','spelling'],
+      Digibord: ['onze-wereldbol','zon-en-planeten','stiltemeter','bordklok','rekenavonturen','loopspel',
+        'lezen','leesbooster','galgje','bingo','rad','timer','planbord'],
+      Kaartjes: ['leeskaartjes-per-avi'],
+      Bouwkaarten: ['bouwplaten','pentomino-studio'],
+      Spelblad: ['rekenspellen','vier-op-een-rij'],
+      'Online spel': ['zisa-spelen'],
+      Klanken: ['zisa-muziekatelier'],
+      Tekenbord: ['zisa-tekenwereld'],
+      Leesboeken: ['zisa-lezen'],
+      Interactief: ['splitsmachine'],
+      'QR-code': ['qr-generator'],
+      Overzicht: ['opvolging-huistaken'],
+      Taakkaart: ['takenbord'],
+      'Op iPad': ['bundel-geld','zisa-lezen','zisa-spelen','takenbord','pentomino-studio','zisa-muziekatelier','mab-en-schema']
+    };
     document.querySelectorAll('.zg-tool').forEach(tool => {
       const emoji = tool.querySelector('.zg-tool-emoji')?.textContent || '';
       const naam = tool.dataset.toolName || tool.textContent.replace(emoji, '').trim();
@@ -589,8 +622,23 @@
       const link = document.createElement('a');
       link.className = tool.className;
       link.href = `voorbeelden/?tool=${slug}`;
-      link.setAttribute('aria-label', `${naam}: bekijk uitleg en voorbeeld`);
+      const labels = Object.keys(vormen).filter(label => vormen[label].includes(slug));
+      link.setAttribute('aria-label', [tool.textContent.trim(), ...labels, 'Bekijk uitleg en voorbeeld'].join(', '));
       while (tool.firstChild) link.appendChild(tool.firstChild);
+      const groep = document.createElement('span');
+      groep.className = 'zg-tool-labels';
+      for (const label of labels) {
+        const badge = document.createElement('span');
+        if (label === 'Op iPad') {
+          badge.className = 'ipad-label';
+          badge.innerHTML='<svg viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="1.5" width="16" height="21" rx="3"/><path d="M8 19h4" stroke-linecap="round"/></svg>Op iPad';
+        } else {
+          if (label === 'Digibord') badge.className = 'digibord';
+          badge.textContent = label;
+        }
+        groep.appendChild(badge);
+      }
+      if (labels.length) link.appendChild(groep);
       const pijl = document.createElement('span');
       pijl.className = 'zg-tool-example-arrow';
       pijl.textContent = 'Bekijk ›';
