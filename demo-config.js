@@ -142,7 +142,7 @@
         '<span class="demo-banner-text">' +
           '<strong>Dit is een demo met voorbeeldklas</strong> — wijzigingen worden niet bewaard.' +
         '</span>' +
-        '<a href="https://www.jufzisa.be/spelgenerator-app" target="_blank" class="demo-banner-btn">' +
+        '<a href="https://www.jufzisa.be/zisa-tools" target="_blank" class="demo-banner-btn">' +
           'Ontdek Zisa Tools →' +
         '</a>' +
       '</div>';
@@ -312,7 +312,7 @@
           '<div class="demo-popup-icon">' + emoji + '</div>' +
           '<div class="demo-popup-title">' + titel + '</div>' +
           '<div class="demo-popup-text">' + tekst + '</div>' +
-          '<a href="https://www.jufzisa.be/spelgenerator-app" target="_blank" class="demo-popup-btn-primary">' +
+          '<a href="https://www.jufzisa.be/zisa-tools" target="_blank" class="demo-popup-btn-primary">' +
             'Ontdek Zisa Tools →' +
           '</a>' +
           '<button class="demo-popup-btn-secondary" onclick="sluitDemoPopup()">' +

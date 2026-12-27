@@ -1080,6 +1080,12 @@ section[id], #zg-prijzen {
 .zg-play-points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}.zg-play-point{display:flex;gap:10px;align-items:flex-start;padding:13px;border:1px solid #e4edf2;border-radius:15px;background:#fff;color:#4f6879;line-height:1.4;font-size:.9rem}.zg-play-point span{font-size:1.25rem}.zg-play-point strong{display:block;color:var(--zg-ink);margin-bottom:2px}
 .zg-play-note{margin:0 0 20px;padding:12px 14px;border-radius:14px;background:#fff5da;color:#725315;font-size:.88rem;line-height:1.45}.zg-play-visual{overflow:hidden;border-radius:24px;background:#eaf6fb;box-shadow:0 14px 34px rgba(24,69,94,.16)}.zg-play-visual img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 @media(max-width:950px){.zg-play-card{grid-template-columns:1fr;gap:26px;padding:26px}.zg-play-visual{order:-1}}@media(max-width:600px){.zg-play-card{padding:18px;border-radius:22px}.zg-play-points{grid-template-columns:1fr}}
+/* De kaart toont de prijs. Dezelfde informatie blijft als tekst beschikbaar. */
+.zg-prices .zg-price {padding:24px 16px;min-width:0}
+.zg-prices .zg-price-illu {width:100%;height:auto;max-width:356px;margin:0 auto 12px;filter:none}
+.zg-prices .zg-price h3,.zg-prices .zg-price-amount {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.zg-prices .zg-price-illu {border-radius:20px}
+@media(max-width:420px){.zg-pricing .zg-prices {grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -1446,32 +1452,30 @@ section[id], #zg-prijzen {
         <h2>Eerlijke prijzen. Geen verborgen kosten.</h2>
         <p class="zg-section-lead">
           Eén keer betalen, alles erbij.<br>
-          Kies voor één maand, twaalf volledige maanden of toegang voor je hele schoolteam.
+          Kies voor één maand, twaalf maanden of je schoolteam. Bij het maand- én jaarabonnement is <strong>Zisa Lezen inbegrepen</strong>. Je betaalt één keer. Je abonnement wordt nooit automatisch verlengd.
         </p>
       </div>
 
       <div class="zg-prices">
 
         <div class="zg-price">
-          <img src="maand.png" alt="" class="zg-price-illu">
+          <img src="https://zisa-startprenten.pages.dev/pro-maand.png" alt="" class="zg-price-illu">
           <h3>Maand</h3>
           <p class="zg-price-sub">Voor wie even wil proeven of een drukke periode wil overbruggen.</p>
           <div class="zg-price-amount">
             <span class="zg-euro">€</span>6
-            <span class="zg-price-period">/ maand</span>
+            <span class="zg-price-period">voor één maand</span>
           </div>
           <ul class="zg-price-list">
-            <li>Toegang tot alle generatoren</li>
             <li>Alle tools onbeperkt gebruiken</li>
-            <li>Nooit automatische verlenging</li>
             <li>Nieuwe tools meteen beschikbaar</li>
           </ul>
-          <a href="https://tools.jufzisa.be/pro/maand.html" target="_blank" rel="noopener" class="zg-price-cta">Start met maand ↗</a>
+          <a href="https://tools.jufzisa.be/pro/maand.html" target="_blank" rel="noopener" class="zg-price-cta">Koop één maand voor €6 ↗</a>
         </div>
 
-        <div class="zg-price zg-featured">
-          <span class="zg-price-badge">Voordeligst</span>
-          <img src="jaar.png" alt="" class="zg-price-illu">
+        <div class="zg-price">
+
+          <img src="https://zisa-startprenten.pages.dev/pro-jaar.png" alt="" class="zg-price-illu">
           <h3>12 maanden</h3>
           <p class="zg-price-sub">De voordeligste keuze. Je toegang loopt twaalf volledige maanden vanaf de dag van aankoop.</p>
           <div class="zg-price-amount">
@@ -1479,16 +1483,14 @@ section[id], #zg-prijzen {
             <span class="zg-price-period">/ 12 maanden</span>
           </div>
           <ul class="zg-price-list">
-            <li>Alles uit het maandpakket</li>
             <li>Ongeveer €3,33 per maand</li>
-            <li>Nooit automatische verlenging</li>
             <li>Nieuwe tools meteen inbegrepen</li>
           </ul>
           <a href="https://tools.jufzisa.be/pro/koop.html" target="_blank" rel="noopener" class="zg-price-cta">Word PRO voor €40 ↗</a>
         </div>
 
         <div class="zg-price">
-          <img src="school.png" alt="" class="zg-price-illu">
+          <img src="https://zisa-startprenten.pages.dev/pro-school.png" alt="" class="zg-price-illu">
           <h3>Voor scholen</h3>
           <p class="zg-price-sub">Eén bestelling, je hele lerarenteam mee. Ideaal voor schoolbreed gebruik.</p>
           <div class="zg-price-amount">
@@ -1496,9 +1498,7 @@ section[id], #zg-prijzen {
             <span class="zg-price-period">/ leerkracht / 12 maanden</span>
           </div>
           <ul class="zg-price-list">
-            <li>Aparte toegang per leerkracht</li>
-            <li>Eén factuur voor de hele school</li>
-            <li>Vanaf 10 leerkrachten: neem even contact op</li>
+            <li>Neem bij meer dan 10 leerkrachten contact op</li>
             <li>Persoonlijk aanspreekpunt</li>
           </ul>
           <a href="https://isabelrockele.github.io/scholen/" target="_blank" rel="noopener" class="zg-price-cta">Vraag schoolpakket aan ↗</a>
@@ -1549,7 +1549,7 @@ section[id], #zg-prijzen {
         <details class="zg-faq-item">
           <summary>Is er een proefversie?</summary>
           <div class="zg-faq-body">
-            Op <strong>demo.jufzisa.be</strong> kan je enkele tools en demo's gratis uitproberen, zodat je een gevoel krijgt van hoe het werkt. Wil je het volledige pakket testen, dan is het maandabonnement (€6) de drempelloze manier om een maand alles te ontdekken.
+            Op <strong>demo.jufzisa.be</strong> kan je enkele tools en demo's gratis uitproberen, zodat je een gevoel krijgt van hoe het werkt. Wil je het volledige pakket testen, dan is het maandabonnement (€6) een manier om alles één maand te gebruiken, inclusief Zisa Lezen. Daarna stopt je toegang vanzelf.
           </div>
         </details>
 
@@ -1577,7 +1577,7 @@ section[id], #zg-prijzen {
         <details class="zg-faq-item">
           <summary>Mijn school wil het schoolbreed afnemen — hoe regelen we dat?</summary>
           <div class="zg-faq-body">
-            Vraag het schoolpakket aan via de knop hierboven of mail rechtstreeks naar <strong>zebrapost@jufzisa.be</strong>. Je krijgt één factuur voor het hele team, en elke leerkracht een eigen toegang. Vanaf 10 leerkrachten is het handig om even contact op te nemen, zodat we samen kunnen bekijken wat het beste past voor jullie school.
+            Vraag het schoolpakket aan via de knop hierboven of mail rechtstreeks naar <strong>zebrapost@jufzisa.be</strong>. Je krijgt één factuur voor het hele team, en elke leerkracht een eigen toegang. Bij meer dan 10 leerkrachten is het handig om even contact op te nemen, zodat we samen kunnen bekijken wat het beste past voor jullie school.
           </div>
         </details>
 
@@ -1615,7 +1615,7 @@ section[id], #zg-prijzen {
           <br><br>
           Ik antwoord meestal binnen één à twee schooldagen.
         </p>
-        <a href="mailto:zebrapost@jufzisa.be?subject=Vraag%20over%20Spelgenerator%20PRO" class="zg-contact-btn">
+        <a href="mailto:zebrapost@jufzisa.be?subject=Vraag%20over%20Zisa%20Tools%20PRO" class="zg-contact-btn">
           ✉️ Stuur een e-mail
         </a>
         <p class="zg-contact-email">Of kopieer het adres: <strong>zebrapost@jufzisa.be</strong></p>
